@@ -1,0 +1,120 @@
+Version 0.7.6
+* Fixed a segfault when opening a project with an existing project open and a disc tab active
+  (thanks to filochard for reporting).
+* (Re)activated help menu.
+
+Version 0.7.5
+* Fixed a segfault around cddb lookup (thanks to filochard for reporting)
+
+Version 0.7.4
+* Added missing "Hide title text on front side" option. Thanks to filochard for reporting!
+* Allow program start even if no case definitions are found.
+* Use the default case if a loaded project uses an unknown case.
+* Added debug and trace log-output commandline options. Default log output level is now info.
+* Fixed switching to the new disc's tab page when a new disc is added.
+* Fixed disc tabs handling when the number of discs is changed in the project page.
+* Fixed a crash when loading a project when a current project exists.
+* Fixed image file names in saved projects.
+
+Version 0.7.2 and 0.7.3
+* Fixed launchpad build dependencies
+
+Version 0.7.1
+* Added Czech translation (thanks to Pavel Fric).
+* Added Netherland translation (thanks to Roger Gabriels).
+* Added Debian package structure.
+
+Version 0.7
+* KDE 4 port. Finally.
+
+Version 0.5
+* Some layout tweaking to make the main window fit better on a 1024x768 screen
+  (thanks to Agnese Bonetti for reporting).
+* Bugfix: Disc #1 tab was not shown on startup when no project was opened.
+* Bugfix: koverartist crashed when ~/.cddb did not exist upon audio-cd
+  import (thanks to Adrian S for reporting).
+* Corrections in German translation.
+* Added support for KinoArtist projects (KinoArtist is not released yet).
+* When importing a disc and the project title or snapshots are not set, the
+  disc settings are then used (like when opening a KMediaFactory project as a
+  project).
+* Added support for automake 2.6.x
+
+Version 0.4.4
+* Bugfix: Translators were not shown in KoverArtist's about dialog (thanks to Edouard Marquez!)
+* Updated message catalogs from the sources. I did not do this for some versions
+  (dont ask....). Translators please update the message catalogs.
+
+Version 0.4.3
+* Added French translation, thanks to Edouard Marquez!
+* Added ability to drag&drop disc files (*.koad) into KoverArtist.
+* KoverArtist now updates the preview smarter.
+* Open-recent-files menu implemented.
+* Bugfix: Can remove images now by clearing the image-url edit field and
+  pressing Return.
+* Bugfix: Dropping CDDB entries did not clear the current disc before adding
+  the titles.
+* Bugfix: Adding/removing discs did not update the disc contents tab.
+* Bugfix: Crash upon CDDB querying in certain conditions.
+* Bugfix: Did not create CDDB directory for storing of retrieved CDDB files.
+
+Version 0.4.2
+* Translation updates: Russian (by Roman Batejkin) and
+  Italian (by Matteo Azzali). Thanks to both!
+* Added a format description for the case XML files: FORMATS
+* Added some versions ago: "make checkinstall" option, for those that use
+  the great checkinstall package creator.
+
+Version 0.4.1
+* Added an option to hide the title/subtitle text on the front side (thanks to Alex Cruz for the idea)
+* If no cases were found try local "cases" directory. This makes testing of
+  KoverArtist, without installing it, possible.
+
+Version 0.4
+* Translations updated
+
+Version 0.3.6
+* Installation fixes: icons and .desktop files (thanks to Dieter Schroeder for reporting)
+
+Version 0.3.5
+* Created configure of 0.3.4 seems to be broken, recreated it (thanks to Edouard Marquez for reporting)
+
+Version 0.3.4
+* Added support for local cddb files
+* Added internet-search for cover images
+* Added European Portuguese translation (thanks to Fl�io Moringa <flavio.moringa@caixamagica.pt>)
+* Added bogous/missing translation entry for Disc menu
+
+Version 0.3.3
+* Polish translation updated and renamed (thanks to Tomil Grabowski <tomig@tomig.com>)
+* Small fix to make KoverArtist work with Kde 3.2
+* Workaround to make cdinfo.cpp compile with some Linux kernel includes.
+* Italian translation added (thanks to Matteo Azzali <matte.az@libero.it>)
+* CDDB/Audio-cd support can be disabled during compile-time with the configure
+  switch --without-audiocd
+* Added configure detection of cdrom headerfiles to make KoverArtist work on other
+  platforms too (currently Linux and FreeBSD are available, with FreeBSD untested)
+* Added application icons (thanks to Nestor Diaz <nestordiaz@equusdigital.com>
+  for the great work!)
+* Improved drag&drop behaviour (mainly bugfixes)
+
+Version 0.3.2
+* Added slim dvd case (thanks to Matteo Azzali <matte.az@libero.it>)
+* Added Spanish translation (thanks to Nestor Diaz <nestordiaz@equusdigital.com>)
+* Moved translation of the cases files *.koac into the message catalogs
+* Changed sides of cd-standard case from 6mm to 6.5mm
+* Added copyright information to all *.cpp and *.h files
+  (thanks to Jonathan Patrick Davies <jpatrickdavies@gmail.com>)
+* Added Polish translation (thanks to Tomil Grabowski <tomig@tomig.com>)
+* Added scanning of audio-cds with cddb lookup
+* Added dropping of cddb-server urls. Now you can search e.g. the freedb
+  website for cds and simply drag&drop the result url into KoverArtist
+  (e.g. when browsing www.freedb.org)
+* When dropping files into KoverArtist, the drop-ability is now checked when
+  dragging into the window.
+* Project title/subtitle are set from cddb information if the project title
+  is empty.
+
+Version 0.3.1
+* Fixed two copy&paste typos in destructor names in rendereffect.cpp
+  athanks to Azzali Matteo for reporting this)

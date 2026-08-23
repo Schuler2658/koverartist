@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE koverartist_project>
+<KoverArtist version="VERSION" creator="PACKAGE">
+ <Title valign="vcenter" color="#000000" halign="hcenter" font="Arial,32,-1,5,75,0,0,0,0,0">This Is Simon &amp; Garfunkel: The Greatest Hits</Title>
+ <SubTitle valign="" color="#000000" halign="right" font="Arial,22,-1,5,75,0,0,0,0,0">Simon &amp; Garfunkel</SubTitle>
+ <TitleEffect color1="#f6ff42" transparency="100" color2="#ffffff" size="14" type="glow"/>
+ <Case background="#ffffff" outline="#888888">cd-slim-contents</Case>
+ <SideEffect color1="#cccccc" transparency="192" color2="#ffffff" size="8" type="none"/>
+ <SideStyle valign="" color="#000000" halign="left" font="Arial,14,-1,5,75,0,0,0,0,0"/>
+ <Image transparency="255" onsides="true" position="scaled" wrap="false" type="front" hideTitle="true">simon and garfukel-front.jpeg</Image>
+ <Image transparency="255" onsides="true" position="scale-crop" type="back"></Image>
+ <Discs>
+  <Effect color1="#ffffff" transparency="125" color2="#a5a5a5" size="8" type="glow"/>
+  <Style valign="" color="#000000" halign="left" font="Arial,14,-1,5,50,0,0,0,0,0"/>
+  <Disc>
+   <Title></Title>
+  </Disc>
+  <Disc>
+   <Title>This Is Simon &amp; Garfunkel: The Greatest Hits</Title>
+   <Entry> 1. Mrs. Robinson</Entry>
+   <Entry> 2. For Emily, Whenever I May Find Her</Entry>
+   <Entry> 3. The Boxer</Entry>
+   <Entry> 4. The 59th Street Bridge Song (Feelinâ Groovy)</Entry>
+   <Entry> 5. The Sound of Silence</Entry>
+   <Entry> 6. I Am a Rock</Entry>
+   <Entry> 7. Scarborough Fair / Canticle</Entry>
+   <Entry> 8. Homeward Bound</Entry>
+   <Entry> 9. Bridge Over Troubled Water</Entry>
+   <Entry>10. America</Entry>
+   <Entry>11. Kathyâs Song</Entry>
+   <Entry>12. El cÃ³ndor pasa (If I Could)</Entry>
+   <Entry>13. Bookends</Entry>
+   <Entry>14. Cecilia</Entry>
+  </Disc>
+ </Discs>
+</KoverArtist>

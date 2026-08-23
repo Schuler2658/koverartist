@@ -1,0 +1,715 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Roger Gabriels <covernl@pcfreesoft.com>, 2008.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: koverartist 0.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2006-07-26 15:29+0200\n"
+"PO-Revision-Date: 2008-07-04 12.30+0200\n"
+"Last-Translator: Roger Gabriels <covernl@pcfreesoft.com>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: main.cpp:37
+msgid ""
+"_: NAME OF TRANSLATORS\n"
+"Your names"
+msgstr "Roger Gabriels"
+
+#: main.cpp:38
+msgid ""
+"_: EMAIL OF TRANSLATORS\n"
+"Your emails"
+msgstr "covernl@pcfreesoft.com"
+
+#: main.cpp:42
+msgid "A program for cd/dvd cover creation"
+msgstr "Een programma voor het creëren van hoezen voor CD's en DVD's"
+
+#: main.cpp:49
+msgid "Project to open"
+msgstr "Open een project"
+
+#: case.cpp:134
+msgid ""
+"Error reading %1:\n"
+"Invalid xml element: %2"
+msgstr ""
+"Fout bij lezen %1:\n"
+"Verkeerd xml element: %2"
+
+#: case.cpp:158
+msgid ""
+"Error reading %1:\n"
+"Invalid 'Connected' value: %2"
+msgstr ""
+"Fout bij lezen %1:\n"
+"Verkeerde connectie waarde: %2"
+
+#: cdinfo.cpp:93
+msgid "You do not have permission to read from %1"
+msgstr "U hebt geen rechten om te lezen van %1"
+
+#: cdinfo.cpp:95
+msgid "Please insert a disc into %1 and try again"
+msgstr "Doe een CD in %1 en probeer het opnieuw."
+
+#: cdinfo.cpp:97
+msgid "%1 is busy"
+msgstr "%1 is bezig"
+
+#: cdinfo.cpp:98
+msgid "Cannot open %1: %2"
+msgstr "Kan %1: %2 niet openen"
+
+#: cdinfo.cpp:108
+msgid "There is no audio-cd in %1"
+msgstr "Er is geen audio-cd in %1"
+
+#: cdinfo.cpp:151 cdinfo.cpp:165
+msgid "Cannot read audio-cd table of contents: %1"
+msgstr "Kan de audio-cd TOC niet lezen: %1"
+
+#: project.cpp:167
+msgid ""
+"Cannot open project %1\n"
+"File does not exist or is not readable"
+msgstr ""
+"Kan project %1 niet openen\n"
+"Bestand bestaat niet of is onleesbaar"
+
+#: project.cpp:186
+msgid ""
+"Cannot load project from %1:\n"
+"Invalid file format %2"
+msgstr ""
+"Kan project %1: niet inladen\n"
+"Verkeerd bestandsformaat %2"
+
+#: project.cpp:217
+msgid ""
+"Cannot load project from %1:\n"
+"Unknown document type %2"
+msgstr ""
+"Kan project %1: niet inladen\n"
+"Verkeerd document type %2"
+
+#: project.cpp:318
+msgid "Unknown case: %1"
+msgstr "Onbekende oorzaak: %1"
+
+#: project.cpp:336
+msgid "Unknown image type: %1"
+msgstr "Onbekend type afbeelding: %1"
+
+#: project.cpp:349 project.cpp:382 disc.cpp:109
+msgid "Unknown XML element: %1"
+msgstr "Onbekend XML element: %1"
+
+#: project.cpp:467
+msgid ""
+"Cannot save project as %1:\n"
+"Invalid file format %2"
+msgstr ""
+"Kan bestand niet opslaan als %1:\n"
+"Verkeerd bestandsformaat %2"
+
+#: mainwindow.cpp:230
+msgid "&Disc"
+msgstr "&CD"
+
+#: mainwindow.cpp:232
+msgid "&New Disc"
+msgstr "&Nieuwe CD"
+
+#: mainwindow.cpp:234
+msgid "&Delete Disc"
+msgstr "&Verwijder CD"
+
+#: mainwindow.cpp:236
+msgid "&Clear Disc"
+msgstr "&CD leeg maken"
+
+#: mainwindow.cpp:238
+msgid "Move Disc to &Front"
+msgstr "Breng CD naar &Voor"
+
+#: mainwindow.cpp:240
+msgid "Move Disc to &Back"
+msgstr "Breng CD naar &Achter"
+
+#: mainwindow.cpp:242
+msgid "&Import Disc"
+msgstr "&Importeer CD"
+
+#: mainwindow.cpp:252
+msgid "Import &Audio-CD"
+msgstr "Importeer &Audio-CD"
+
+#: mainwindow.cpp:256
+msgid "&Export Disc"
+msgstr "&Exporteer CD"
+
+#: mainwindow.cpp:261
+msgid "&Extras"
+msgstr "&Extra"
+
+#: mainwindow.cpp:263
+msgid "&Search for cover images..."
+msgstr "&Zoeken naar label afbeeldingen..."
+
+#: mainwindow.cpp:269
+msgid "&Redisplay"
+msgstr "&Herbekijk"
+
+#: mainwindow.cpp:272
+msgid "New Window"
+msgstr "Nieuw Venster"
+
+#: mainwindow.cpp:284
+msgid "Project"
+msgstr "Project"
+
+#: mainwindow.cpp:296
+msgid "Number of Discs"
+msgstr "CD Nummer"
+
+#: mainwindow.cpp:321
+msgid "Case"
+msgstr "CD / DVD Doos"
+
+#: mainwindow.cpp:336
+msgid "Title"
+msgstr "Titel"
+
+#: mainwindow.cpp:357
+msgid "Sub Title"
+msgstr "Subtitel"
+
+#: mainwindow.cpp:377
+msgid "Title and Sub Title Effect"
+msgstr "Titel en Subtitel Effecten"
+
+#: mainwindow.cpp:401
+msgid "Options"
+msgstr "Opties"
+
+#: mainwindow.cpp:415 pref.cpp:51
+msgid "General"
+msgstr "Algemeen"
+
+#: mainwindow.cpp:420
+msgid "Background"
+msgstr "Achtergrond"
+
+#: mainwindow.cpp:427
+msgid "Change the background color"
+msgstr "Verander achtergrondkleur"
+
+#: mainwindow.cpp:433 effectconfig.cpp:49
+msgid "Outline"
+msgstr "Schaduw Uitlijning"
+
+#: mainwindow.cpp:440
+msgid "Change the outline color"
+msgstr "Verander de uitlijnkleur"
+
+#: mainwindow.cpp:448
+msgid "Front Picture"
+msgstr "Afbeelding voorzijde"
+
+#: mainwindow.cpp:458
+msgid "Wrap image around front and back side"
+msgstr "Afbeelding over voor- en achterzijde"
+
+#: mainwindow.cpp:466
+msgid "Hide title text on front side"
+msgstr "Verberg titeltekst op voorzijde"
+
+#: mainwindow.cpp:478
+msgid "Back Picture"
+msgstr "Afbeelding achterzijde"
+
+#: mainwindow.cpp:492
+msgid "Disc Contents Text"
+msgstr "CD inhoudstabel"
+
+#: mainwindow.cpp:507
+msgid "Disc Contents Effect"
+msgstr "Schaduweffecten CD inhoudstabel"
+
+#: mainwindow.cpp:519
+msgid "Side Text"
+msgstr "Tekst op zijkant"
+
+#: mainwindow.cpp:533
+msgid "Side Text Effect"
+msgstr "Effecten tekst op zijkant"
+
+#: mainwindow.cpp:562
+msgid "Disc Title (optional)"
+msgstr "CD Títel (optioneel)"
+
+#: mainwindow.cpp:575
+msgid "Disc Contents"
+msgstr "CD inhoud"
+
+#: mainwindow.cpp:746
+msgid ""
+"The project \"%1\" has been modified.\n"
+"Do you want to save your changes or discard them?"
+msgstr ""
+"Het project \"%1\" is aangepast.\n"
+"Wilt u de aanpassingen opslaan of annuleren?"
+
+#: mainwindow.cpp:748
+msgid "Confirm Close"
+msgstr "Confirmeer Sluiten"
+
+#: mainwindow.cpp:805
+msgid "Use for front side"
+msgstr "Gebruik voorzijde"
+
+#: mainwindow.cpp:806
+msgid "Use for back side"
+msgstr "Gebruik achterzijde"
+
+#: mainwindow.cpp:808
+msgid "Cancel"
+msgstr "Annuleer"
+
+#: mainwindow.cpp:928 mainwindow.cpp:1176
+msgid "All Supported Files"
+msgstr "Alle ondersteunde bestanden"
+
+#: mainwindow.cpp:929 mainwindow.cpp:956
+msgid "KoverArtist Projects"
+msgstr "KoverArtist Projecten"
+
+#: mainwindow.cpp:930 mainwindow.cpp:1178
+msgid "KMediaFactory Projects"
+msgstr "KMediaFactory Projecten"
+
+#: mainwindow.cpp:931 mainwindow.cpp:1180 imageconfig.cpp:53
+msgid "All Files"
+msgstr "Alle bestanden"
+
+#: mainwindow.cpp:934
+msgid "Open Project"
+msgstr "Open project"
+
+#: mainwindow.cpp:959
+msgid "Save Project"
+msgstr "Opslaan Project"
+
+#: mainwindow.cpp:976
+msgid ""
+"A file '%1' already exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+"Het bestand '%1' bestaat reeds.\n"
+"Wilt u het overschrijven?"
+
+#: mainwindow.cpp:977
+msgid "Save file"
+msgstr "Opslaan bestand"
+
+#: mainwindow.cpp:1014
+msgid ""
+"The current disc is not empty.\n"
+"Continue and clear it?"
+msgstr ""
+"De huidige CD is niet leeg.\n"
+"Verder gaan en CD leeg maken?"
+
+#: mainwindow.cpp:1015
+msgid "Clear disc"
+msgstr "CD leeg maken"
+
+#: mainwindow.cpp:1055
+msgid ""
+"The current disc is not empty.\n"
+"Continue and delete it?"
+msgstr ""
+"Huidige CD is niet leeg.\n"
+"Verder gaan en verwijderen?"
+
+#: mainwindow.cpp:1056
+msgid "Delete disc"
+msgstr "Verwijder CD"
+
+#: mainwindow.cpp:1103
+msgid ""
+"Disc #%1 is not empty.\n"
+"Continue and replace it?"
+msgstr ""
+"Huidige CD is niet leeg.\n"
+"Verder gaan en herplaatsen?"
+
+#: mainwindow.cpp:1104
+msgid "Import disc"
+msgstr "Importeer CD"
+
+#: mainwindow.cpp:1177 mainwindow.cpp:1230
+msgid "KoverArtist Discs"
+msgstr "KoverArtist CD"
+
+#: mainwindow.cpp:1179 mainwindow.cpp:1231
+msgid "Text Files"
+msgstr "Tekst bestanden"
+
+#: mainwindow.cpp:1183
+msgid "Import Disc"
+msgstr "Importeer CD"
+
+#: mainwindow.cpp:1234
+msgid "Export disc"
+msgstr "Exporteer CD"
+
+#: mainwindow.cpp:1274
+msgid "Please set a title and try again."
+msgstr "Type een titel en probeer het opnieuw"
+
+#: mainwindow.cpp:1281
+msgid ""
+"The cover search is performed by querying an internet search engine for "
+"images, using the title and subtitle as keywords. You can then drag&drop the "
+"selected image(s) from the browser into the KoverArtist window."
+msgstr ""
+"Een internetzoekmachine zal de afbeelding van het label zoeken,door gebruik te "
+"maken van de titel en subtitel als sleutelwoord. Daarna kunt u de geselcteerde "
+"afbeelding(en) van uw browser slepen naar het Koverartist venster."
+
+#: mainwindow.cpp:1286
+msgid "Search For Cover Images"
+msgstr "Zoeken naar label afbeeldingen"
+
+#: mainwindow.cpp:1292
+msgid "Starting external browser..."
+msgstr "Opstarten externe browser..."
+
+#: mainwindow.cpp:1418
+msgid "unnamed.koap"
+msgstr "naamloze.koap"
+
+#: disc.cpp:141
+msgid ""
+"Cannot open disc %1\n"
+"File does not exist or is not readable"
+msgstr ""
+"Kan CD %1 niet openen\n"
+"Bestand bestaat niet of is onleesbaar"
+
+#: disc.cpp:170
+msgid "File %1 has unsupported document type %2"
+msgstr "Bestand %1 heeft niet ondersteund document type %2"
+
+#: disc.cpp:205 disc.cpp:223
+msgid "%1: expected XML element %2"
+msgstr "%1: verwacht XML element %2"
+
+#: disc.cpp:265
+msgid "Unsupported file format %1"
+msgstr "Niet ondersteund bestandsformaat %1"
+
+#: image.cpp:146
+msgid "Cannot load image %1"
+msgstr "Kan afbeelding niet laden %1"
+
+#: effectconfig.cpp:48
+msgid "No Effect"
+msgstr "Zonder effect"
+
+#: effectconfig.cpp:50
+msgid "Glow"
+msgstr "Neon"
+
+#: effectconfig.cpp:51
+msgid "Shadow"
+msgstr "Schaduw"
+
+#: effectconfig.cpp:52
+msgid "Box"
+msgstr "Omkadering"
+
+#: effectconfig.cpp:61
+msgid "Change the primary effect color"
+msgstr "Verander het primaire kleureffect"
+
+#: effectconfig.cpp:67
+msgid "Change the secondary effect color"
+msgstr "Verander het secundaire kleureffect"
+
+#: effectconfig.cpp:72
+msgid "Size"
+msgstr "Grootte"
+
+#: effectconfig.cpp:89
+msgid "Transparency"
+msgstr "Transparantie"
+
+#: textstyleconfig.cpp:57
+msgid "Change the font"
+msgstr "Verander het lettertype"
+
+#: textstyleconfig.cpp:64
+msgid "Change the text color"
+msgstr "Verander de tekstkleur"
+
+#: rendererbase.cpp:283
+msgid ""
+"Internal error: invalid\n"
+"image position #%1 %2"
+msgstr ""
+"Interne fout: verkeerde\n"
+"positie van afbeelding #%1 %2"
+
+#: imageconfig.cpp:53
+msgid "Image Files"
+msgstr "Afbeeldingsbestanden"
+
+#: imageconfig.cpp:62
+msgid "Position"
+msgstr "Positie"
+
+#: imageconfig.cpp:67
+msgid "Centered"
+msgstr "Gecentreerd ware grootte"
+
+#: imageconfig.cpp:68
+msgid "Tiled"
+msgstr "Linksboven ware grootte"
+
+#: imageconfig.cpp:69
+msgid "Centered Tiled"
+msgstr "Centrum ware grootte"
+
+#: imageconfig.cpp:70
+msgid "Centered Maxpect"
+msgstr "Maximaal Gecentreerd"
+
+#: imageconfig.cpp:71
+msgid "Scaled"
+msgstr "Volledig Passend"
+
+#: imageconfig.cpp:72
+msgid "Scale & Crop"
+msgstr "Passend Gecentreerd"
+
+#: imageconfig.cpp:78
+msgid "Image covers sides"
+msgstr "Afbeelding bedekt zijkant"
+
+#: pref.cpp:44
+msgid "KoverArtist Preferences"
+msgstr "KoverArtist voorkeuren"
+
+#: pref.cpp:51
+msgid "General Options"
+msgstr "Algemene opties"
+
+#: pref.cpp:56
+msgid "Audio-CDs"
+msgstr "Audio-CD's"
+
+#: pref.cpp:56
+msgid "Audio-CD And CDDB Options"
+msgstr "Audio-CD And CDDB Opties"
+
+#: prefcddb.cpp:55
+msgid "Set project title from CDDB information if the project title is empty."
+msgstr "Type project titel van CDDB informatie wanneer de project titel leeg is."
+
+#: prefcddb.cpp:64
+msgid "Audio-CD Device"
+msgstr "Audio-CD Apparaat"
+
+#: prefcddb.cpp:67
+msgid "Device"
+msgstr "Apparaat"
+
+#: prefcddb.cpp:77
+msgid "CDDB Access Mode"
+msgstr "CDDB Actie Mode"
+
+#: prefcddb.cpp:84
+msgid "Only local"
+msgstr "Alleen lokaal"
+
+#: prefcddb.cpp:85
+msgid "Only remote"
+msgstr "Alleen internet"
+
+#: prefcddb.cpp:86
+msgid "Local and remote"
+msgstr "Lokaal en internet"
+
+#: prefcddb.cpp:101
+msgid "Server For Remote CDDB Queries"
+msgstr "Server voor internet CDDB Queries"
+
+#: prefcddb.cpp:104
+msgid "CDDB-Server"
+msgstr "CDDB-Server"
+
+#: prefcddb.cpp:110
+msgid "Port"
+msgstr "Poort"
+
+#: prefcddb.cpp:116
+msgid "Mirrors"
+msgstr "Spiegelservers"
+
+#: prefcddb.cpp:119
+msgid "Select a mirror..."
+msgstr "Selecteer een spiegelserver..."
+
+#: prefcddb.cpp:130
+msgid "Local CDDB Cache Directories"
+msgstr "Lokale CDDB Cache Mappen"
+
+#: prefcddb.cpp:137
+msgid ""
+"Audio-CD and CDDB support was disabled during compile time.\n"
+"Either manually during configure or because your system is not supported."
+msgstr ""
+"Audio-CD en CDDB ondersteuning waren uitgeschakeld tijdens de compilatietijd.\n"
+"Ofwel manueel in de configuratie ofwel is uw systeem niet ondersteund."
+
+#: prefcddb.cpp:206
+msgid "Select a CDDB Mirror"
+msgstr "Selecteer een CDDB spiegelserver"
+
+#: prefcddb.cpp:207
+msgid ""
+"Please select a CDDB mirror from\n"
+"the list below:"
+msgstr ""
+"Selecteer een CDDB spiegelserver van\n"
+"de lijst hieronder:"
+
+#: prefgeneral.cpp:46
+msgid "Copy pictures into the project directory when the project is saved."
+msgstr "Kopieer afbeeldingen in projectmap wanneer het project is opgeslagen."
+
+#: prefgeneral.cpp:50
+msgid "When loading pictures, remove black borders on both sides."
+msgstr "Verwijder zwarte kader wanneer afbeeldingen worden geladen."
+
+#: prefgeneral.cpp:56
+msgid "URL for searching cover images (%1 is replaced by the search string):"
+msgstr "URL voor het zoeken naar labelafbeeldingen (%1 is geplaatst in de zoekstring):"
+
+#: prefgeneral.cpp:94
+msgid "The image search url must contain a %1"
+msgstr "De zoek URL moet %1 bevatten"
+
+#: cddbquery.cpp:78
+msgid ""
+"A cddb query is already active.\n"
+"Please try again afterwards."
+msgstr ""
+"Een CDDB query is reeds aktief.\n"
+"Probeer het opnieuw achterwaards."
+
+#: cddbquery.cpp:79 cddbquery.cpp:173 cddbquery.cpp:177 cddbquery.cpp:421
+#: cddbquery.cpp:510 cddbquery.cpp:518 cddbquery.cpp:544
+msgid "Error"
+msgstr "Fout"
+
+#: cddbquery.cpp:104
+msgid "Scanning local CDDB files..."
+msgstr "Lokale CDDB bestanden worden gescand..."
+
+#: cddbquery.cpp:109 cddbquery.cpp:223
+msgid "Found: %1"
+msgstr "Fout: %1"
+
+#: cddbquery.cpp:114
+msgid "No matching local CDDB files found."
+msgstr "Geen data bij lokale CDDB bestanden gevonden."
+
+#: cddbquery.cpp:119
+msgid "Querying CDDB server %1..."
+msgstr "Querying CDDB server %1..."
+
+#: cddbquery.cpp:135
+msgid "Scanning audio-cd..."
+msgstr "Audio-CD wordt gescand"
+
+#: cddbquery.cpp:187
+msgid "Multiple Matches Found"
+msgstr "Meerdere resultaten gevonden"
+
+#: cddbquery.cpp:188
+msgid ""
+"Multiple database entries match.\n"
+"Please select the right one."
+msgstr ""
+"Meerdere databank ingangen gevonden.\n"
+"Selecteer de juiste."
+
+#: cddbquery.cpp:218 cddbquery.cpp:241
+msgid "Fetching details..."
+msgstr "Leuke details..."
+
+#: cddbquery.cpp:249
+msgid "Unknown CDDB reply: %1"
+msgstr "Onbekend CDDB antwoord: %1"
+
+#: cddbquery.cpp:378
+msgid "Cannot read temporary file: %1"
+msgstr "Kan tijdelijk bestand %1 niet lezen"
+
+#: cddbquery.cpp:420
+msgid "Cannot read %1: %2"
+msgstr "Onleesbaar %1: %2"
+
+#: cddbquery.cpp:508
+msgid "Cannot create directory %1/%2 for cddb file storage: %3"
+msgstr "Kan map %1%2 niet maken om CDDB bestand %3 op te slaan"
+
+#: cddbquery.cpp:516
+msgid "Cannot enter directory %1: %2"
+msgstr "Kan niet in map %1: %2"
+
+#: cddbquery.cpp:542
+msgid "Cannot write %1: %2"
+msgstr "Kan %1:%2 niet schrijven"
+
+#: cases/cd-multiple.koac:6
+msgid "Multi CD Case"
+msgstr "Multi-CD-hoes (Dubbele doos)"
+
+#: cases/cd-slim-contents.koac:6
+msgid "Slim CD Case with Contents"
+msgstr "CD-hoes met inhoud (Voorzijde)"
+
+#: cases/cd-slim-simple.koac:6
+msgid "Slim CD Case without Contents"
+msgstr "CD-hoes zonder inhoud (Voorzijde)"
+
+#: cases/cd-standard.koac:6
+msgid "Standard CD Case"
+msgstr "Standard CD-hoes"
+
+#: cases/cd-wideslim-contents.koac:6
+msgid "Slim CD Case with Side and Contents"
+msgstr "CD-hoes met zijkant en inhoud (Achterzijde)"
+
+#: cases/cd-wideslim-simple.koac:6
+msgid "Slim CD Case with Side no Contents"
+msgstr "CD-hoes met zijkant zonder inhoud (Achterzijde)"
+
+#: cases/dvd-slim.koac:6
+msgid "Slim DVD Case"
+msgstr "DVD-hoes (Smal)"
+
+#: cases/dvd-standard.koac:6
+msgid "Standard DVD Case"
+msgstr "Standaard DVD-hoes"

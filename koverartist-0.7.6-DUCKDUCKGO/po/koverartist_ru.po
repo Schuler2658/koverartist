@@ -1,0 +1,936 @@
+# translation of ru.po to
+# KoverArtist Russian Translation
+# Copyright (C) 2006 Roman Batejkin <romulak@mail.ru>
+# This file is distributed under the same license as the KoverArtist package.
+# Roman Batejkin <romulak@mail.ru>
+msgid ""
+msgstr ""
+"Project-Id-Version: ru\n"
+"Report-Msgid-Bugs-To: mailto:taferner@kde.org\n"
+"POT-Creation-Date: 2011-06-05 14:38+0200\n"
+"PO-Revision-Date: 2006-06-22 10:30+0300\n"
+"Last-Translator: Roman Batejkin <romulak@mail.ru>\n"
+"Language-Team: <ru@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: case.cpp:129 case.cpp:153 disc.cpp:201 disc.cpp:237 disc.cpp:256
+#: disc.cpp:306 disc.cpp:352 image.cpp:132 project.cpp:199 project.cpp:232
+#: project.cpp:448 project.cpp:510 rendererbase.cpp:287
+#, fuzzy
+msgid "KoverArtist Error"
+msgstr "Проекты KoverArtist"
+
+#: case.cpp:130
+msgid ""
+"Error reading %1:\n"
+"Invalid xml element: %2"
+msgstr ""
+"Ошибка чтения %1:\n"
+"Неверный элемент xml:%2"
+
+#: case.cpp:154
+msgid ""
+"Error reading %1:\n"
+"Invalid 'Connected' value: %2"
+msgstr ""
+"Ошибка чтения %1:\n"
+"Неверное значение 'Соединенный':%2"
+
+#: case.cpp:301 disc.cpp:130 project.cpp:329 project.cpp:349 project.cpp:396
+#, fuzzy
+msgid "KoverArtist Warning"
+msgstr "Диски KoverArtist"
+
+#: case.cpp:302
+msgid ""
+"KoverArtist did not find any case definitions.\n"
+"This looks like a broken installation.\n"
+"\n"
+"Only the builtin standard cd case will be\n"
+"available."
+msgstr ""
+
+#: cddbquery.cpp:81
+msgid ""
+"A cddb query is already active.\n"
+"Please try again afterwards."
+msgstr ""
+"Запрос к cddb уже активен.\n"
+"Пожалуйста попробуйте позже."
+
+#: cddbquery.cpp:82 cddbquery.cpp:142 cddbquery.cpp:176 cddbquery.cpp:180
+#: cddbquery.cpp:432 cddbquery.cpp:520 cddbquery.cpp:532 main.cpp:49
+msgid "Error"
+msgstr "Ошибка"
+
+#: cddbquery.cpp:107
+msgid "Scanning local CDDB files..."
+msgstr "Сканирование локальных файлов CDDB..."
+
+#: cddbquery.cpp:112 cddbquery.cpp:227
+msgid "Found: %1"
+msgstr "Найдено:%1"
+
+#: cddbquery.cpp:117
+msgid "No matching local CDDB files found."
+msgstr "Не найдено подходящих локальных файлов CDDB."
+
+#: cddbquery.cpp:122
+msgid "Querying CDDB server %1..."
+msgstr "Опрашивается CDDB сервер %1..."
+
+#: cddbquery.cpp:138
+msgid "Scanning audio-cd..."
+msgstr "Сканирование аудиодиска..."
+
+#: cddbquery.cpp:191
+msgid "Multiple Matches Found"
+msgstr "Обнаружены многочисленные запросы"
+
+#: cddbquery.cpp:192
+msgid ""
+"Multiple database entries match.\n"
+"Please select the right one."
+msgstr ""
+"Многочисленные запросы к базе данных.\n"
+"Пожалуйста выберите единственно верный."
+
+#: cddbquery.cpp:222 cddbquery.cpp:251
+msgid "Fetching details..."
+msgstr "Привлекательные детали..."
+
+#: cddbquery.cpp:259
+msgid "Unknown CDDB reply: %1"
+msgstr "Неизвестный запрос к CDDB: %1"
+
+#: cddbquery.cpp:388
+msgid "Cannot read temporary file: %1"
+msgstr "Невозможно прочитать временный файл:%1"
+
+#: cddbquery.cpp:431
+msgid "Cannot read %1: %2"
+msgstr "Невозможно прочитать %1: %2"
+
+#: cddbquery.cpp:518
+msgid "Cannot create directory %1/%2 for cddb file storage: %3"
+msgstr ""
+
+#: cddbquery.cpp:530
+msgid "Cannot write %1: %2"
+msgstr "Невозможно записать %1: %2"
+
+#: cdinfo.cpp:93
+msgid "You do not have permission to read from %1"
+msgstr "Вы не имеете прав для чтения из %1"
+
+#: cdinfo.cpp:95
+msgid "Please insert a disc into %1 and try again"
+msgstr "Пожалуйста вставьте диск в %1 и попробуйте снова"
+
+#: cdinfo.cpp:97
+msgid "%1 is busy"
+msgstr "%1 занят"
+
+#: cdinfo.cpp:98
+msgid "Cannot open %1: %2"
+msgstr "Невозможно открыть %1: %2"
+
+#: cdinfo.cpp:108
+msgid "There is no audio-cd in %1"
+msgstr "Это не аудиодиск в %1"
+
+#: cdinfo.cpp:151 cdinfo.cpp:165
+msgid "Cannot read audio-cd table of contents: %1"
+msgstr "Не возможно прочесть таблицу содержания аудиодиска: %1"
+
+#: disc.cpp:131 project.cpp:397
+msgid "Unknown XML element: %1"
+msgstr "Незвестный XML элемент: %1"
+
+#: disc.cpp:165
+#, fuzzy
+msgid ""
+"Cannot open disc %1\n"
+"File does not exist or is not readable"
+msgstr ""
+"Невозможно открыть проект %1\n"
+"Файл не сущевствует или не читаем"
+
+#: disc.cpp:202
+msgid "File %1 has unsupported document type %2"
+msgstr "Файл %1 имеет неподдерживаемый тип документа %2"
+
+#: disc.cpp:238 disc.cpp:257 disc.cpp:307
+msgid "%1: expected XML element %2"
+msgstr "%1: расширенный элемент xml %2 "
+
+#: disc.cpp:353
+msgid "Unsupported file format %1"
+msgstr "Неподдерживаемый формат файла %1"
+
+#: effectwidget.cpp:47
+msgid "No Effect"
+msgstr "Нет эффекта"
+
+#: effectwidget.cpp:48 taboptions.cpp:59
+msgid "Outline"
+msgstr "Контур"
+
+#: effectwidget.cpp:49
+msgid "Glow"
+msgstr "Отблеск"
+
+#: effectwidget.cpp:50
+msgid "Shadow"
+msgstr "Тень"
+
+#: effectwidget.cpp:51
+msgid "Box"
+msgstr "Коробка"
+
+#: effectwidget.cpp:60
+msgid "Change the primary effect color"
+msgstr "Выбор главного цветового эффекта"
+
+#: effectwidget.cpp:66
+msgid "Change the secondary effect color"
+msgstr "Выбор вторичного цветового эффекта"
+
+#: effectwidget.cpp:73
+msgid "Size"
+msgstr "Размер"
+
+#: effectwidget.cpp:97
+msgid "Transparency"
+msgstr "Прозрачность"
+
+#: imageconfig.cpp:52
+msgid "Image Files"
+msgstr "Файлы образов"
+
+#: imageconfig.cpp:52 mainwindow.cpp:678 mainwindow.cpp:949
+msgid "All Files"
+msgstr "Все файлы"
+
+#: imageconfig.cpp:62 imagewidget.cpp:73
+msgid "Position"
+msgstr "Позиция"
+
+#: imageconfig.cpp:67 imagewidget.cpp:78
+msgid "Centered"
+msgstr "Центр"
+
+#: imageconfig.cpp:68 imagewidget.cpp:79
+msgid "Tiled"
+msgstr "Черепицей"
+
+#: imageconfig.cpp:69 imagewidget.cpp:80
+msgid "Centered Tiled"
+msgstr "Черепицей по центру"
+
+#: imageconfig.cpp:70 imagewidget.cpp:81
+msgid "Centered Maxpect"
+msgstr "По центру полноразмерный"
+
+#: imageconfig.cpp:71 imagewidget.cpp:82
+msgid "Scaled"
+msgstr "Масштабированый"
+
+#: imageconfig.cpp:72 imagewidget.cpp:83
+msgid "Scale & Crop"
+msgstr "По центру и обрезать"
+
+#: imageconfig.cpp:78 imagewidget.cpp:91
+msgid "Image covers sides"
+msgstr "Стороны образов обложек"
+
+#: image.cpp:133
+#, fuzzy
+msgid ""
+"Cannot load image\n"
+"%1\n"
+"\n"
+"%2"
+msgstr "Невозможно загрузить образ %1"
+
+#: image.cpp:134
+msgid "broken image or unknown format"
+msgstr ""
+
+#: imagewidget.cpp:132
+msgid "Load an image"
+msgstr ""
+
+#: imagewidget.cpp:133
+msgid ""
+"Images (*.png *.jpg *.gif *.xpm)\n"
+"All Files (*)\n"
+msgstr ""
+
+#: main.cpp:33
+#, fuzzy
+msgid "KoverArtist"
+msgstr "Диски KoverArtist"
+
+#: main.cpp:34
+msgid "A program for cd/dvd cover creation"
+msgstr "Программа для создания обложек cd/dvd"
+
+#: main.cpp:35
+msgid "(C) 2006-2011 Stefan Taferner"
+msgstr ""
+
+#: main.cpp:36
+msgid "Stefan Taferner"
+msgstr ""
+
+#: main.cpp:36
+msgid "author"
+msgstr ""
+
+#: main.cpp:39
+msgid "Project to open"
+msgstr "Открытие проекта"
+
+#: main.cpp:48
+msgid "Error while loading the case definitions"
+msgstr ""
+
+#: mainwindow.cpp:144
+msgid "Project"
+msgstr "Проект"
+
+#: mainwindow.cpp:145
+msgid "Options"
+msgstr "Опции"
+
+#: mainwindow.cpp:214
+#, fuzzy
+msgid "&New"
+msgstr "&Новый диск"
+
+#: mainwindow.cpp:215
+msgid "&Open..."
+msgstr ""
+
+#: mainwindow.cpp:216
+msgid "&Save"
+msgstr ""
+
+#: mainwindow.cpp:217
+msgid "Save &As..."
+msgstr ""
+
+#: mainwindow.cpp:218
+msgid "Re&vert"
+msgstr ""
+
+#: mainwindow.cpp:219
+msgid "&Print..."
+msgstr ""
+
+#: mainwindow.cpp:220
+msgid "&Quit"
+msgstr ""
+
+#: mainwindow.cpp:223
+msgid "&New Disc"
+msgstr "&Новый диск"
+
+#: mainwindow.cpp:224
+msgid "&Delete Disc"
+msgstr "&Удалить диск"
+
+#: mainwindow.cpp:225
+msgid "&Clear Disc"
+msgstr "&Очистить диск"
+
+#: mainwindow.cpp:226
+msgid "Move Disc to &Front"
+msgstr "Повернуть диск &передом"
+
+#: mainwindow.cpp:227
+msgid "Move Disc to &Back"
+msgstr "Повернуть диск &задом"
+
+#: mainwindow.cpp:229
+#, fuzzy
+msgid "&Import &Audio-CD"
+msgstr "Импорт &аудиодиска"
+
+#: mainwindow.cpp:231
+msgid "&Import Disc"
+msgstr "&Импорт диска"
+
+#: mainwindow.cpp:232
+msgid "&Export Disc"
+msgstr "&Экспорт диска"
+
+#: mainwindow.cpp:235
+msgid "&Search for cover images..."
+msgstr "&Поиск изображений обложек..."
+
+#: mainwindow.cpp:238
+msgid "&Settings..."
+msgstr ""
+
+#: mainwindow.cpp:241
+msgid "&Redisplay"
+msgstr "&Обновить"
+
+#: mainwindow.cpp:242
+msgid "New Window"
+msgstr "Новое Окно"
+
+#: mainwindow.cpp:248
+msgid "&File"
+msgstr ""
+
+#: mainwindow.cpp:262
+msgid "&Disc"
+msgstr "&Диск"
+
+#: mainwindow.cpp:276
+msgid "&Extras"
+msgstr "&Дополнительно"
+
+#: mainwindow.cpp:279
+msgid "&Settings"
+msgstr ""
+
+#: mainwindow.cpp:288
+msgid "Main Toolbar"
+msgstr ""
+
+#: mainwindow.cpp:367
+#, fuzzy
+msgid "unnamed"
+msgstr "безымянный.koap"
+
+#: mainwindow.cpp:374
+msgid "modified"
+msgstr ""
+
+#: mainwindow.cpp:387
+#, fuzzy
+msgid "Disc %1"
+msgstr "&Диск"
+
+#: mainwindow.cpp:461
+msgid "Confirm Close"
+msgstr "Подтверждение закрытия"
+
+#: mainwindow.cpp:462
+msgid ""
+"The project \"%1\" has been modified.\n"
+"Do you want to save your changes or discard them?"
+msgstr ""
+"Проект \"%1\" был изменен.\n"
+"Вы хотите сохранить изменения или отменить их ?"
+
+#: mainwindow.cpp:525
+msgid "Use for front side"
+msgstr "Использовать для передней стороны"
+
+#: mainwindow.cpp:526
+msgid "Use for back side"
+msgstr "Использовать для задней стороны"
+
+#: mainwindow.cpp:528
+msgid "Cancel"
+msgstr "Отмена"
+
+#: mainwindow.cpp:663
+#, fuzzy
+msgid "Open Project - KoverArtist"
+msgstr "Открыть проект"
+
+#: mainwindow.cpp:664 mainwindow.cpp:709
+#, fuzzy
+msgid ""
+"KoverArtist Projects (*.koap)\n"
+"All Files (*)"
+msgstr "Проекты KoverArtist"
+
+#: mainwindow.cpp:674 mainwindow.cpp:944
+msgid "All Supported Files"
+msgstr "Все поддерживаемые файлы"
+
+#: mainwindow.cpp:675 mainwindow.cpp:720
+msgid "KoverArtist Projects"
+msgstr "Проекты KoverArtist"
+
+#: mainwindow.cpp:676 mainwindow.cpp:946
+#, fuzzy
+msgid "KinoArtist Projects"
+msgstr "Проекты KoverArtist"
+
+#: mainwindow.cpp:677 mainwindow.cpp:947
+msgid "KMediaFactory Projects"
+msgstr "Проекты KMediaFactory"
+
+#: mainwindow.cpp:681
+msgid "Open Project"
+msgstr "Открыть проект"
+
+#: mainwindow.cpp:708
+#, fuzzy
+msgid "Save Project - KoverArtist"
+msgstr "Сохранить проект"
+
+#: mainwindow.cpp:723
+msgid "Save Project"
+msgstr "Сохранить проект"
+
+#: mainwindow.cpp:740
+msgid ""
+"A file '%1' already exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+"Файл '%1' уже сущевствует.\n"
+"Вы хотите перезаписать его ?"
+
+#: mainwindow.cpp:741
+msgid "Save file"
+msgstr "Сохранить файл"
+
+#: mainwindow.cpp:779
+msgid "Clear disc"
+msgstr "Очистить диск"
+
+#: mainwindow.cpp:780
+msgid ""
+"The current disc is not empty.\n"
+"Continue and clear it?"
+msgstr ""
+"Текущий диск не пустой.\n"
+"Продолжить и очистить его ?"
+
+#: mainwindow.cpp:821
+msgid "Delete disc"
+msgstr "Удалить диск"
+
+#: mainwindow.cpp:822
+msgid ""
+"The current disc is not empty.\n"
+"Continue and delete it?"
+msgstr ""
+"Текущий диск не пустой.\n"
+"Продолжить и удалить  его ?"
+
+#: mainwindow.cpp:870
+msgid "Import disc"
+msgstr "Импорт диска"
+
+#: mainwindow.cpp:871
+#, fuzzy
+msgid ""
+"Disc #%1 is not empty.\n"
+"Continue and replace it?"
+msgstr ""
+"Текущий диск не пустой.\n"
+"Продолжить и перезаписать его ?"
+
+#: mainwindow.cpp:945 mainwindow.cpp:1013
+msgid "KoverArtist Discs"
+msgstr "Диски KoverArtist"
+
+#: mainwindow.cpp:948 mainwindow.cpp:1014
+msgid "Text Files"
+msgstr "Текстовые файлы"
+
+#: mainwindow.cpp:952
+msgid "Import Disc"
+msgstr "Импорт диска"
+
+#: mainwindow.cpp:1017
+msgid "Export disc"
+msgstr "Экспорт диска"
+
+#: mainwindow.cpp:1057
+msgid "Please set a title and try again."
+msgstr "Пожалуйста установите заголовок и попробуйте снова."
+
+#: mainwindow.cpp:1064
+msgid ""
+"The cover search is performed by querying an internet search engine for "
+"images, using the title and subtitle as keywords. You can then drag&drop the "
+"selected image(s) from the browser into the KoverArtist window."
+msgstr ""
+"Поиск обложек предоставляет запрос к поиску в интернете изображений "
+"используя заголовки и подзаголовки. Вы можете захватить&перенести выбранные "
+"образы изображения(ий) из браузера в окно Kover Artist."
+
+#: mainwindow.cpp:1069
+msgid "Search For Cover Images"
+msgstr "Поиск  изображений обложек "
+
+#: mainwindow.cpp:1074
+msgid "Starting external browser..."
+msgstr "Запустить внешний браузер..."
+
+#: mainwindow.cpp:1201
+msgid "unnamed.koap"
+msgstr "безымянный.koap"
+
+#: prefcddb.cpp:56
+msgid "Set project title from CDDB information if the project title is empty."
+msgstr ""
+"Установка заголовка проекта из информации CDDB , если заголок был пуст."
+
+#: prefcddb.cpp:66
+msgid "Audio-CD Device"
+msgstr "Аудиоустройство"
+
+#: prefcddb.cpp:70
+msgid "Device"
+msgstr "Устройство"
+
+#: prefcddb.cpp:83
+msgid "CDDB Access Mode"
+msgstr "Режим доступа к CDDB"
+
+#: prefcddb.cpp:95
+msgid "Only local"
+msgstr "Только локально"
+
+#: prefcddb.cpp:96
+msgid "Only remote"
+msgstr "Только удаленно"
+
+#: prefcddb.cpp:97
+msgid "Local and remote"
+msgstr "Локально и удаленно"
+
+#: prefcddb.cpp:112
+msgid "Server For Remote CDDB Queries"
+msgstr "Сервер для удаленных запросов к CDDB"
+
+#: prefcddb.cpp:116
+msgid "CDDB-Server"
+msgstr "CDDB- Сервер"
+
+#: prefcddb.cpp:124
+msgid "Port"
+msgstr "Порт"
+
+#: prefcddb.cpp:132
+msgid "Mirrors"
+msgstr "Зеркала"
+
+#: prefcddb.cpp:136
+msgid "Select a mirror..."
+msgstr "Выбор зеркала..."
+
+#: prefcddb.cpp:150
+msgid "Local CDDB Cache Directories"
+msgstr "Локальные каталоги кеша CDDB"
+
+#: prefcddb.cpp:157
+msgid ""
+"Audio-CD and CDDB support was disabled during compile time.\n"
+"Either manually during configure or because your system is not supported."
+msgstr ""
+"Поддержка аудиодисков и CDDB были запрещены во время процесса компиляции.\n"
+"Или вручную настройте конфигурацию  сборки, или ваша система не "
+"поддерживается."
+
+#: prefcddb.cpp:232
+msgid "Select a CDDB Mirror"
+msgstr "Выбор CDDB зеркала"
+
+#: prefcddb.cpp:233
+msgid ""
+"Please select a CDDB mirror from\n"
+"the list below:"
+msgstr ""
+"Пожалуйста выберите CDDB зеркало из \n"
+" листа ниже:"
+
+#: pref.cpp:45
+msgid "KoverArtist Preferences"
+msgstr "Настройки KoverArtist"
+
+#: pref.cpp:58 taboptions.cpp:42
+msgid "General"
+msgstr "Главные"
+
+#: pref.cpp:63
+msgid "Audio-CDs"
+msgstr "Аудиодиски"
+
+#: prefgeneral.cpp:44
+msgid "Copy pictures into the project directory when the project is saved."
+msgstr "Сохранить изображения внутри проекта , когда проект будет сохранен."
+
+#: prefgeneral.cpp:48
+msgid "When loading pictures, remove black borders on both sides."
+msgstr ""
+"Когда загрузятся изображения черные бордюры с обоих сторон будут удалены."
+
+#: prefgeneral.cpp:54
+msgid "URL for searching cover images (%1 is replaced by the search string):"
+msgstr "URL для поиска образов обложек (%1 это перепишет строку поиска ):"
+
+#: prefgeneral.cpp:93
+msgid "The image search url must contain a %1"
+msgstr "Url поиска образа должен содержать %1"
+
+#: project.cpp:179
+msgid ""
+"Cannot open project %1\n"
+"File does not exist or is not readable"
+msgstr ""
+"Невозможно открыть проект %1\n"
+"Файл не сущевствует или не читаем"
+
+#: project.cpp:200
+msgid ""
+"Cannot load project from %1:\n"
+"Invalid file format %2"
+msgstr ""
+"Невозможно загрузить проект из %1:\n"
+"Неверный формат файла %2"
+
+#: project.cpp:233
+msgid ""
+"Cannot load project from %1:\n"
+"Unknown document type %2"
+msgstr ""
+"Невозможно загрузить проект из %1:\n"
+"Неизвестный тип документа %2"
+
+#: project.cpp:330
+msgid "Unknown case: %1"
+msgstr "Неизвестная коробка: %1"
+
+#: project.cpp:350
+msgid "Unknown image type: %1"
+msgstr "Неизвестный тип образа: %1"
+
+#: project.cpp:449
+#, fuzzy
+msgid ""
+"Cannot copy file %1\n"
+"to %2:\n"
+"%3"
+msgstr "Невозможно открыть %1: %2"
+
+#: project.cpp:450
+msgid "Target file exists"
+msgstr ""
+
+#: project.cpp:511
+msgid ""
+"Cannot save project as %1:\n"
+"Invalid file format %2"
+msgstr ""
+"Невозможно сохранить проект как %1:\n"
+"Неверный формат файла %2"
+
+#: rendererbase.cpp:288
+msgid ""
+"Internal error: invalid\n"
+"image position #%1 %2"
+msgstr ""
+"Внутренняя ошибка: неверное\n"
+"положение образа #%1 %2"
+
+#: tabdisc.cpp:37
+msgid "Disc Title (optional)"
+msgstr "Заголовок диска (опционально)"
+
+#: tabdisc.cpp:50
+msgid "Disc Contents"
+msgstr "Содержание диска"
+
+#: tabdisc.cpp:71
+msgid "New"
+msgstr ""
+
+#: tabdisc.cpp:74
+msgid ""
+"Create a new entry\n"
+"at the end of the list"
+msgstr ""
+
+#: tabdisc.cpp:78
+msgid "Remove"
+msgstr ""
+
+#: tabdisc.cpp:81
+msgid "Remove the current entry"
+msgstr ""
+
+#: tabdisc.cpp:85
+msgid "Move Up"
+msgstr ""
+
+#: tabdisc.cpp:88
+msgid ""
+"Move the current entry\n"
+"upwards in the list"
+msgstr ""
+
+#: tabdisc.cpp:92
+msgid "Move Down"
+msgstr ""
+
+#: tabdisc.cpp:95
+msgid ""
+"Move the current entry\n"
+"downwards in the list"
+msgstr ""
+
+#: taboptions.cpp:48
+msgid "Background"
+msgstr "Фон"
+
+#: taboptions.cpp:73
+msgid "Front Picture"
+msgstr "Переднее изображение"
+
+#: taboptions.cpp:79
+msgid "Wrap image around front and back side"
+msgstr "Обернуть изображение передней и задней частей"
+
+#: taboptions.cpp:87
+msgid "Back Picture"
+msgstr "Заднее изображение"
+
+#: taboptions.cpp:96
+msgid "Disc Contents Text"
+msgstr "Текст содержания диска"
+
+#: taboptions.cpp:109
+msgid "Side Text"
+msgstr "Сторона текста"
+
+#: tabproject.cpp:38
+msgid "Number of Discs"
+msgstr "Номера дисков"
+
+#: tabproject.cpp:46
+msgid "Case"
+msgstr "Коробка"
+
+#: tabproject.cpp:56
+msgid "Title"
+msgstr "Заголовок"
+
+#: tabproject.cpp:76
+msgid "Sub Title"
+msgstr "Подзаголовок"
+
+#: tabproject.cpp:93
+msgid "Title and Sub Title Effect"
+msgstr "Эффекты  заголовка и подзаголовка"
+
+#: textstylewidget.cpp:58
+msgid "Change the font"
+msgstr "Выбор шрифта"
+
+#: textstylewidget.cpp:65
+msgid "Change the text color"
+msgstr "Выбор цвета текста"
+
+#: textstylewidget.cpp:73
+#, fuzzy
+msgid "Align the text to the left side"
+msgstr "Скрыть текст заголовка на передней части"
+
+#: textstylewidget.cpp:77
+#, fuzzy
+msgid "Center the text horizontally"
+msgstr "Выбор цвета текста"
+
+#: textstylewidget.cpp:81
+#, fuzzy
+msgid "Align the text to the right side"
+msgstr "Скрыть текст заголовка на передней части"
+
+#: textstylewidget.cpp:90
+msgid "Align the text to the top"
+msgstr ""
+
+#: textstylewidget.cpp:94
+#, fuzzy
+msgid "Center the text vertically"
+msgstr "Выбор цвета текста"
+
+#: textstylewidget.cpp:98
+msgid "Align the text to the bottom"
+msgstr ""
+
+#: textstylewidget.cpp:155
+msgid "KoverArtist - Select the Text Font"
+msgstr ""
+
+#: build/rc.cpp:1
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr ""
+
+#: build/rc.cpp:2
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr ""
+
+#~ msgid ""
+#~ "_: NAME OF TRANSLATORS\n"
+#~ "Your names"
+#~ msgstr "Roman Batejkin"
+
+#~ msgid ""
+#~ "_: EMAIL OF TRANSLATORS\n"
+#~ "Your emails"
+#~ msgstr "romulak@mail.ru"
+
+#~ msgid "Change the background color"
+#~ msgstr "Выбор цвета фона"
+
+#~ msgid "Change the outline color"
+#~ msgstr "Выбор цвета контура"
+
+#~ msgid "Disc Contents Effect"
+#~ msgstr "Эффекты содержания диска"
+
+#~ msgid "Side Text Effect"
+#~ msgstr "Эффекты стороны текста"
+
+#~ msgid "General Options"
+#~ msgstr "Главные Настройки"
+
+#~ msgid "Audio-CD And CDDB Options"
+#~ msgstr "Аудиоустройство и CDDB Настройки"
+
+#, fuzzy
+#~ msgid "Cannot enter directory %1: %2"
+#~ msgstr "Невозможно записать %1: %2"
+
+#~ msgid "Multi CD Case"
+#~ msgstr "Многодисковая коробка"
+
+#~ msgid "Slim CD Case with Contents"
+#~ msgstr "Тонкая коробка с cодержанием"
+
+#~ msgid "Slim CD Case without Contents"
+#~ msgstr "Тонкая коробка без cодержания"
+
+#~ msgid "Standard CD Case"
+#~ msgstr "Стандартная коробка"
+
+#~ msgid "Slim CD Case with Side and Contents"
+#~ msgstr "Тонкая коробка со сторонами и содержанием"
+
+#~ msgid "Slim CD Case with Side no Contents"
+#~ msgstr "Тонкая коробка со стороной без cодержания"
+
+#~ msgid "Slim DVD Case"
+#~ msgstr "Тонкая коробка для DVD"
+
+#~ msgid "Standard DVD Case"
+#~ msgstr "Стандартная коробка для DVD"

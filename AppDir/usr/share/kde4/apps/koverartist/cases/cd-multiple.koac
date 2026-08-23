@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE koverartistcase SYSTEM "koverartistcase.dtd">
+<!-- Copyright (C) 2006 by Stefan Taferner <taferner@kde.org> -->
+<!-- This file is distributed under the same license as the KoverArtist package -->
+<koverartistcase version="1">
+ <Label>Multi CD Case</Label>
+ <FrontBackConnected>none</FrontBackConnected>
+ <Front width="1380" height="1180" />
+ <Back width="1380" height="1180" />
+ <BackLeftSide width="55" />
+ <BackRightSide width="55" />
+ <FrontLeftSide width="55" />
+ <FrontRightSide width="55" />
+</koverartistcase>

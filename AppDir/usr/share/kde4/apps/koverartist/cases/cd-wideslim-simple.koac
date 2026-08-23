@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE koverartistcase SYSTEM "koverartistcase.dtd">
+<!-- Copyright (C) 2006 by Stefan Taferner <taferner@kde.org> -->
+<!-- This file is distributed under the same license as the KoverArtist package -->
+<koverartistcase version="1">
+ <Label>Slim CD Case with Side no Contents</Label>
+ <FrontBackConnected>none</FrontBackConnected>
+ <Front width="1370" height="1210" />
+ <Back width="0" height="0" />
+ <BackLeftSide width="0" />
+ <BackRightSide width="0" />
+ <FrontLeftSide width="32" />
+ <FrontRightSide width="0" />
+</koverartistcase>

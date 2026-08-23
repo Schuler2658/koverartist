@@ -1,0 +1,12 @@
+/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/uninstall.dir
+/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/koverartist.dir
+/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/translations.dir
+/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/deploy.dir
+/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/package.dir
+/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/test.dir
+/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/edit_cache.dir
+/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/rebuild_cache.dir
+/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/list_install_components.dir
+/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/install.dir
+/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/install/local.dir
+/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/install/strip.dir

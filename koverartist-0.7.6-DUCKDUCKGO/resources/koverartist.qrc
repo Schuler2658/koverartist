@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/icons">
+    <file>document-save.png</file>
+    <file>document-close.png</file>
+    <file>dialog-cancel.png</file>
+  </qresource>
+</RCC>

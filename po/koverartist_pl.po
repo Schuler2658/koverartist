@@ -1,0 +1,943 @@
+# translation of pl.po to Polish
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+#
+# Tomil Grabowski <tomig@tomig.com>, 2006.
+msgid ""
+msgstr ""
+"Project-Id-Version: pl\n"
+"Report-Msgid-Bugs-To: mailto:taferner@kde.org\n"
+"POT-Creation-Date: 2011-06-05 14:38+0200\n"
+"PO-Revision-Date: 2006-05-03 22:45+0200\n"
+"Last-Translator: Tomil Grabowski <tomig@tomig.com>\n"
+"Language-Team: Polish\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.11.1\n"
+
+#: case.cpp:129 case.cpp:153 disc.cpp:201 disc.cpp:237 disc.cpp:256
+#: disc.cpp:306 disc.cpp:352 image.cpp:132 project.cpp:199 project.cpp:232
+#: project.cpp:448 project.cpp:510 rendererbase.cpp:287
+#, fuzzy
+msgid "KoverArtist Error"
+msgstr "Projekty KoverArtist"
+
+#: case.cpp:130
+msgid ""
+"Error reading %1:\n"
+"Invalid xml element: %2"
+msgstr ""
+"Błąd czytania %1:\n"
+"niepoprawny element xml: %2"
+
+#: case.cpp:154
+msgid ""
+"Error reading %1:\n"
+"Invalid 'Connected' value: %2"
+msgstr ""
+"Błąd czytania %1:\n"
+"niepoprawna wartość połączenia: %2"
+
+#: case.cpp:301 disc.cpp:130 project.cpp:329 project.cpp:349 project.cpp:396
+#, fuzzy
+msgid "KoverArtist Warning"
+msgstr "Dyski KoverArtist"
+
+#: case.cpp:302
+msgid ""
+"KoverArtist did not find any case definitions.\n"
+"This looks like a broken installation.\n"
+"\n"
+"Only the builtin standard cd case will be\n"
+"available."
+msgstr ""
+
+#: cddbquery.cpp:81
+msgid ""
+"A cddb query is already active.\n"
+"Please try again afterwards."
+msgstr ""
+"Zapytanie do bazy CDDB jest już aktywne.\n"
+"Proszę spróbuj później."
+
+#: cddbquery.cpp:82 cddbquery.cpp:142 cddbquery.cpp:176 cddbquery.cpp:180
+#: cddbquery.cpp:432 cddbquery.cpp:520 cddbquery.cpp:532 main.cpp:49
+msgid "Error"
+msgstr "Błąd"
+
+#: cddbquery.cpp:107
+msgid "Scanning local CDDB files..."
+msgstr "Przeszukuję lokalne pliki CDDB..."
+
+#: cddbquery.cpp:112 cddbquery.cpp:227
+msgid "Found: %1"
+msgstr "Znalazłem: %1"
+
+#: cddbquery.cpp:117
+msgid "No matching local CDDB files found."
+msgstr "Brak pasujących lokalnych plików CDDB."
+
+#: cddbquery.cpp:122
+msgid "Querying CDDB server %1..."
+msgstr "Pytam serwer CDDB %1..."
+
+#: cddbquery.cpp:138
+msgid "Scanning audio-cd..."
+msgstr "Przeszukuję audio-cd..."
+
+#: cddbquery.cpp:191
+msgid "Multiple Matches Found"
+msgstr "Znalazłem wiele pasujących"
+
+#: cddbquery.cpp:192
+msgid ""
+"Multiple database entries match.\n"
+"Please select the right one."
+msgstr ""
+"Wielokrotne trafienia w bazie.\n"
+"Proszę wybrać jedno."
+
+#: cddbquery.cpp:222 cddbquery.cpp:251
+msgid "Fetching details..."
+msgstr "Korzystne szczegóły..."
+
+#: cddbquery.cpp:259
+#, fuzzy
+msgid "Unknown CDDB reply: %1"
+msgstr "Nieznany przypadek: %1"
+
+#: cddbquery.cpp:388
+#, fuzzy
+msgid "Cannot read temporary file: %1"
+msgstr "Nie można załadować obrazu %1"
+
+#: cddbquery.cpp:431
+#, fuzzy
+msgid "Cannot read %1: %2"
+msgstr "Nie można załadować obrazu %1"
+
+#: cddbquery.cpp:518
+msgid "Cannot create directory %1/%2 for cddb file storage: %3"
+msgstr ""
+
+#: cddbquery.cpp:530
+#, fuzzy
+msgid "Cannot write %1: %2"
+msgstr "Nie można załadować obrazu %1"
+
+#: cdinfo.cpp:93
+msgid "You do not have permission to read from %1"
+msgstr "Nie masz zezwolenia na czytanie z %1"
+
+#: cdinfo.cpp:95
+msgid "Please insert a disc into %1 and try again"
+msgstr "Proszę włóż dysk do %1 i spróbuj ponownie"
+
+#: cdinfo.cpp:97
+msgid "%1 is busy"
+msgstr "%1 jest zajęty"
+
+#: cdinfo.cpp:98
+#, fuzzy
+msgid "Cannot open %1: %2"
+msgstr "Nie można załadować obrazu %1"
+
+#: cdinfo.cpp:108
+msgid "There is no audio-cd in %1"
+msgstr "Nie ma audio-cd w %1"
+
+#: cdinfo.cpp:151 cdinfo.cpp:165
+msgid "Cannot read audio-cd table of contents: %1"
+msgstr "Nie mogę przeczydać zawartości audio-cd w: %1"
+
+#: disc.cpp:131 project.cpp:397
+msgid "Unknown XML element: %1"
+msgstr "Nieznany element XML: %1"
+
+#: disc.cpp:165
+#, fuzzy
+msgid ""
+"Cannot open disc %1\n"
+"File does not exist or is not readable"
+msgstr ""
+"Nie można otworzyć projektu %1\n"
+"Plik nie istnieje lub nie można go przeczytać "
+
+#: disc.cpp:202
+msgid "File %1 has unsupported document type %2"
+msgstr "Plik %1 jest nieobsługiwanym typem dokumentu %2"
+
+#: disc.cpp:238 disc.cpp:257 disc.cpp:307
+msgid "%1: expected XML element %2"
+msgstr "%1: spodziewany element XML %2"
+
+#: disc.cpp:353
+msgid "Unsupported file format %1"
+msgstr "Nieznany format pliku %1"
+
+#: effectwidget.cpp:47
+msgid "No Effect"
+msgstr "Brak efektu"
+
+#: effectwidget.cpp:48 taboptions.cpp:59
+msgid "Outline"
+msgstr "Brzeg"
+
+#: effectwidget.cpp:49
+msgid "Glow"
+msgstr "Poświata"
+
+#: effectwidget.cpp:50
+msgid "Shadow"
+msgstr "Cień"
+
+#: effectwidget.cpp:51
+msgid "Box"
+msgstr "W ramce"
+
+#: effectwidget.cpp:60
+msgid "Change the primary effect color"
+msgstr "Zmiana pierwszego koloru efektu"
+
+#: effectwidget.cpp:66
+msgid "Change the secondary effect color"
+msgstr "Zmiana drugiego koloru efektu"
+
+#: effectwidget.cpp:73
+msgid "Size"
+msgstr "Rozmiar"
+
+#: effectwidget.cpp:97
+msgid "Transparency"
+msgstr "Przezroczystość"
+
+#: imageconfig.cpp:52
+msgid "Image Files"
+msgstr "Pliki obrazów"
+
+#: imageconfig.cpp:52 mainwindow.cpp:678 mainwindow.cpp:949
+msgid "All Files"
+msgstr "Wszystkie pliki"
+
+#: imageconfig.cpp:62 imagewidget.cpp:73
+msgid "Position"
+msgstr "Pozycja"
+
+#: imageconfig.cpp:67 imagewidget.cpp:78
+msgid "Centered"
+msgstr "Centralna"
+
+#: imageconfig.cpp:68 imagewidget.cpp:79
+msgid "Tiled"
+msgstr "Sąsiadująco"
+
+#: imageconfig.cpp:69 imagewidget.cpp:80
+msgid "Centered Tiled"
+msgstr "Centralna-sąsiadująco"
+
+#: imageconfig.cpp:70 imagewidget.cpp:81
+msgid "Centered Maxpect"
+msgstr "Centralna wypełnienie"
+
+#: imageconfig.cpp:71 imagewidget.cpp:82
+msgid "Scaled"
+msgstr "Wypełnienie"
+
+#: imageconfig.cpp:72 imagewidget.cpp:83
+msgid "Scale & Crop"
+msgstr "Wypełnienie i przycięcie"
+
+#: imageconfig.cpp:78 imagewidget.cpp:91
+msgid "Image covers sides"
+msgstr "Obraz pokrywa też grzbiet"
+
+#: image.cpp:133
+#, fuzzy
+msgid ""
+"Cannot load image\n"
+"%1\n"
+"\n"
+"%2"
+msgstr "Nie można załadować obrazu %1"
+
+#: image.cpp:134
+msgid "broken image or unknown format"
+msgstr ""
+
+#: imagewidget.cpp:132
+msgid "Load an image"
+msgstr ""
+
+#: imagewidget.cpp:133
+msgid ""
+"Images (*.png *.jpg *.gif *.xpm)\n"
+"All Files (*)\n"
+msgstr ""
+
+#: main.cpp:33
+#, fuzzy
+msgid "KoverArtist"
+msgstr "Dyski KoverArtist"
+
+#: main.cpp:34
+msgid "A program for cd/dvd cover creation"
+msgstr "Program do tworzenia okładek do pudełek CD/DVD."
+
+#: main.cpp:35
+msgid "(C) 2006-2011 Stefan Taferner"
+msgstr ""
+
+#: main.cpp:36
+msgid "Stefan Taferner"
+msgstr ""
+
+#: main.cpp:36
+msgid "author"
+msgstr ""
+
+#: main.cpp:39
+#, fuzzy
+msgid "Project to open"
+msgstr "Projekt"
+
+#: main.cpp:48
+msgid "Error while loading the case definitions"
+msgstr ""
+
+#: mainwindow.cpp:144
+msgid "Project"
+msgstr "Projekt"
+
+#: mainwindow.cpp:145
+msgid "Options"
+msgstr "Opcje"
+
+#: mainwindow.cpp:214
+#, fuzzy
+msgid "&New"
+msgstr "&Nowy dysk"
+
+#: mainwindow.cpp:215
+msgid "&Open..."
+msgstr ""
+
+#: mainwindow.cpp:216
+msgid "&Save"
+msgstr ""
+
+#: mainwindow.cpp:217
+msgid "Save &As..."
+msgstr ""
+
+#: mainwindow.cpp:218
+msgid "Re&vert"
+msgstr ""
+
+#: mainwindow.cpp:219
+msgid "&Print..."
+msgstr ""
+
+#: mainwindow.cpp:220
+msgid "&Quit"
+msgstr ""
+
+#: mainwindow.cpp:223
+msgid "&New Disc"
+msgstr "&Nowy dysk"
+
+#: mainwindow.cpp:224
+msgid "&Delete Disc"
+msgstr "Skasuj dysk"
+
+#: mainwindow.cpp:225
+msgid "&Clear Disc"
+msgstr "Wyczyść dysk"
+
+#: mainwindow.cpp:226
+msgid "Move Disc to &Front"
+msgstr "Przesuń dysk do przodu"
+
+#: mainwindow.cpp:227
+msgid "Move Disc to &Back"
+msgstr "Przesuń dysk do tyłu"
+
+#: mainwindow.cpp:229
+#, fuzzy
+msgid "&Import &Audio-CD"
+msgstr "Importuj audio-cd"
+
+#: mainwindow.cpp:231
+msgid "&Import Disc"
+msgstr "&Import dysku"
+
+#: mainwindow.cpp:232
+msgid "&Export Disc"
+msgstr "&Eksport dysku"
+
+#: mainwindow.cpp:235
+msgid "&Search for cover images..."
+msgstr "Szukaj obrazów na okładki..."
+
+#: mainwindow.cpp:238
+msgid "&Settings..."
+msgstr ""
+
+#: mainwindow.cpp:241
+msgid "&Redisplay"
+msgstr "Odśwież"
+
+#: mainwindow.cpp:242
+msgid "New Window"
+msgstr "Nowe okno"
+
+#: mainwindow.cpp:248
+msgid "&File"
+msgstr ""
+
+#: mainwindow.cpp:262
+#, fuzzy
+msgid "&Disc"
+msgstr "Dysk"
+
+#: mainwindow.cpp:276
+msgid "&Extras"
+msgstr "Dodatki"
+
+#: mainwindow.cpp:279
+msgid "&Settings"
+msgstr ""
+
+#: mainwindow.cpp:288
+msgid "Main Toolbar"
+msgstr ""
+
+#: mainwindow.cpp:367
+msgid "unnamed"
+msgstr ""
+
+#: mainwindow.cpp:374
+msgid "modified"
+msgstr ""
+
+#: mainwindow.cpp:387
+#, fuzzy
+msgid "Disc %1"
+msgstr "Dysk"
+
+#: mainwindow.cpp:461
+msgid "Confirm Close"
+msgstr "Potwierdź zakończenie"
+
+#: mainwindow.cpp:462
+msgid ""
+"The project \"%1\" has been modified.\n"
+"Do you want to save your changes or discard them?"
+msgstr ""
+"Projekt \"%1\" był modyfikowany.\n"
+"Zapisz zmiany lub porzuć je."
+
+#: mainwindow.cpp:525
+msgid "Use for front side"
+msgstr "Użyj do przedniej strony"
+
+#: mainwindow.cpp:526
+msgid "Use for back side"
+msgstr "Użyj do tylnej strony"
+
+#: mainwindow.cpp:528
+msgid "Cancel"
+msgstr "Anuluj"
+
+#: mainwindow.cpp:663
+#, fuzzy
+msgid "Open Project - KoverArtist"
+msgstr "Otwórz projekt"
+
+#: mainwindow.cpp:664 mainwindow.cpp:709
+#, fuzzy
+msgid ""
+"KoverArtist Projects (*.koap)\n"
+"All Files (*)"
+msgstr "Projekty KoverArtist"
+
+#: mainwindow.cpp:674 mainwindow.cpp:944
+msgid "All Supported Files"
+msgstr "wyszystkie obsługiwane pliki"
+
+#: mainwindow.cpp:675 mainwindow.cpp:720
+msgid "KoverArtist Projects"
+msgstr "Projekty KoverArtist"
+
+#: mainwindow.cpp:676 mainwindow.cpp:946
+#, fuzzy
+msgid "KinoArtist Projects"
+msgstr "Projekty KoverArtist"
+
+#: mainwindow.cpp:677 mainwindow.cpp:947
+msgid "KMediaFactory Projects"
+msgstr "Projekty KMediaFactory"
+
+#: mainwindow.cpp:681
+msgid "Open Project"
+msgstr "Otwórz projekt"
+
+#: mainwindow.cpp:708
+#, fuzzy
+msgid "Save Project - KoverArtist"
+msgstr "Zapisz projekt"
+
+#: mainwindow.cpp:723
+msgid "Save Project"
+msgstr "Zapisz projekt"
+
+#: mainwindow.cpp:740
+msgid ""
+"A file '%1' already exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+"Plik '%1' już istnieje.\n"
+"Chcesz go nadpisać?"
+
+#: mainwindow.cpp:741
+msgid "Save file"
+msgstr "Zapisz plik"
+
+#: mainwindow.cpp:779
+msgid "Clear disc"
+msgstr "Czysty dysk"
+
+#: mainwindow.cpp:780
+msgid ""
+"The current disc is not empty.\n"
+"Continue and clear it?"
+msgstr ""
+"Bieżący dysk nie jest pusty.\n"
+"Kontynułuj i wyczyść go?"
+
+#: mainwindow.cpp:821
+msgid "Delete disc"
+msgstr "Wymaż dysk"
+
+#: mainwindow.cpp:822
+msgid ""
+"The current disc is not empty.\n"
+"Continue and delete it?"
+msgstr ""
+"Bieżący dysk nie jest pusty.\n"
+"Kontynułuj i skasuj go?"
+
+#: mainwindow.cpp:870
+msgid "Import disc"
+msgstr "Importuj dysk"
+
+#: mainwindow.cpp:871
+#, fuzzy
+msgid ""
+"Disc #%1 is not empty.\n"
+"Continue and replace it?"
+msgstr ""
+"Bieżący dysk nie jest pusty.\n"
+"Kontynułuj i zamień go?"
+
+#: mainwindow.cpp:945 mainwindow.cpp:1013
+msgid "KoverArtist Discs"
+msgstr "Dyski KoverArtist"
+
+#: mainwindow.cpp:948 mainwindow.cpp:1014
+msgid "Text Files"
+msgstr "Pliki tekstowe"
+
+#: mainwindow.cpp:952
+msgid "Import Disc"
+msgstr "Import dysku "
+
+#: mainwindow.cpp:1017
+msgid "Export disc"
+msgstr "Eksport dysku"
+
+#: mainwindow.cpp:1057
+msgid "Please set a title and try again."
+msgstr "Proszę ustaw tytuł i spróbuj ponownie."
+
+#: mainwindow.cpp:1064
+msgid ""
+"The cover search is performed by querying an internet search engine for "
+"images, using the title and subtitle as keywords. You can then drag&drop the "
+"selected image(s) from the browser into the KoverArtist window."
+msgstr ""
+"Wyszukiwanie obrazów będzie wykonywało zapytania do internetu na podstawie "
+"tytułu i podtytułu. Przeciągnij i upuść obraz(y) z przeglądarki do okna "
+"KoverArtist."
+
+#: mainwindow.cpp:1069
+msgid "Search For Cover Images"
+msgstr "Szukaj obrazów na okładki"
+
+#: mainwindow.cpp:1074
+msgid "Starting external browser..."
+msgstr "Startuję zewnętrzną przeglądarkę..."
+
+#: mainwindow.cpp:1201
+msgid "unnamed.koap"
+msgstr ""
+
+#: prefcddb.cpp:56
+msgid "Set project title from CDDB information if the project title is empty."
+msgstr ""
+"Gdy tytuł projektu jest pusty ustaw tytuł projektu z informacji bazy CDDB."
+
+#: prefcddb.cpp:66
+msgid "Audio-CD Device"
+msgstr "Urządzenie Audio-CD"
+
+#: prefcddb.cpp:70
+msgid "Device"
+msgstr "Urządzenie"
+
+#: prefcddb.cpp:83
+msgid "CDDB Access Mode"
+msgstr "Tryb dostępu do CDDB"
+
+#: prefcddb.cpp:95
+msgid "Only local"
+msgstr "tylko lokalny"
+
+#: prefcddb.cpp:96
+msgid "Only remote"
+msgstr "tylko zdalny"
+
+#: prefcddb.cpp:97
+msgid "Local and remote"
+msgstr "lokalny i zdalny"
+
+#: prefcddb.cpp:112
+#, fuzzy
+msgid "Server For Remote CDDB Queries"
+msgstr "Serwer do zapytań CDDB"
+
+#: prefcddb.cpp:116
+msgid "CDDB-Server"
+msgstr "CDDB-Serwer"
+
+#: prefcddb.cpp:124
+msgid "Port"
+msgstr ""
+
+#: prefcddb.cpp:132
+msgid "Mirrors"
+msgstr "Mirrory"
+
+#: prefcddb.cpp:136
+msgid "Select a mirror..."
+msgstr "Wybierz mirror..."
+
+#: prefcddb.cpp:150
+msgid "Local CDDB Cache Directories"
+msgstr "Lokalne katalogi z bazami CDDB"
+
+#: prefcddb.cpp:157
+msgid ""
+"Audio-CD and CDDB support was disabled during compile time.\n"
+"Either manually during configure or because your system is not supported."
+msgstr ""
+"Obsługa Audio-CD i CDDB została wyłączona podczas kompilacji.\n"
+"Albo jakieś ręczne ustawienia podczas konfiguracji albo dlatego, że Twój "
+"system tego nie wspiera."
+
+#: prefcddb.cpp:232
+msgid "Select a CDDB Mirror"
+msgstr "Wybierz mirror CDDB"
+
+#: prefcddb.cpp:233
+msgid ""
+"Please select a CDDB mirror from\n"
+"the list below:"
+msgstr ""
+"Wybierz mirror CDDB\n"
+"z poniżej listy :"
+
+#: pref.cpp:45
+msgid "KoverArtist Preferences"
+msgstr "Opcje KoverArtist"
+
+#: pref.cpp:58 taboptions.cpp:42
+msgid "General"
+msgstr "Ogólne"
+
+#: pref.cpp:63
+msgid "Audio-CDs"
+msgstr "Audio-CD"
+
+#: prefgeneral.cpp:44
+msgid "Copy pictures into the project directory when the project is saved."
+msgstr "Podczas zapisu projektu kopiuj obrazy do katalogu projektu."
+
+#: prefgeneral.cpp:48
+msgid "When loading pictures, remove black borders on both sides."
+msgstr "Podczas ładowania obrazów usuń czarne brzegi z obu stron."
+
+#: prefgeneral.cpp:54
+msgid "URL for searching cover images (%1 is replaced by the search string):"
+msgstr ""
+"Adres URL po poszukiwania obrazów na okładki (%1 zastępuje szukany ciąg "
+"znaków):"
+
+#: prefgeneral.cpp:93
+msgid "The image search url must contain a %1"
+msgstr "Adres URL do wyszukiwania obrazów musi zawierać %1"
+
+#: project.cpp:179
+msgid ""
+"Cannot open project %1\n"
+"File does not exist or is not readable"
+msgstr ""
+"Nie można otworzyć projektu %1\n"
+"Plik nie istnieje lub nie można go przeczytać "
+
+#: project.cpp:200
+msgid ""
+"Cannot load project from %1:\n"
+"Invalid file format %2"
+msgstr ""
+"Nie można otworzyć projektu z %1:\n"
+"Niepoprawny format pliku %2"
+
+#: project.cpp:233
+msgid ""
+"Cannot load project from %1:\n"
+"Unknown document type %2"
+msgstr ""
+"Nie można otworzyć projektu z %1:\n"
+"Nieznany typ dokumentu %2"
+
+#: project.cpp:330
+msgid "Unknown case: %1"
+msgstr "Nieznany przypadek: %1"
+
+#: project.cpp:350
+msgid "Unknown image type: %1"
+msgstr "Nieznany type obrazu: %1"
+
+#: project.cpp:449
+#, fuzzy
+msgid ""
+"Cannot copy file %1\n"
+"to %2:\n"
+"%3"
+msgstr "Nie można załadować obrazu %1"
+
+#: project.cpp:450
+msgid "Target file exists"
+msgstr ""
+
+#: project.cpp:511
+msgid ""
+"Cannot save project as %1:\n"
+"Invalid file format %2"
+msgstr ""
+"Nie można zapisać projektu jako %1:\n"
+"Niepoprawny format pliku %2"
+
+#: rendererbase.cpp:288
+msgid ""
+"Internal error: invalid\n"
+"image position #%1 %2"
+msgstr ""
+"Wewnętrzny błąd: błędna\n"
+"pozycja obrazu # %1 %2"
+
+#: tabdisc.cpp:37
+msgid "Disc Title (optional)"
+msgstr "Tytuł dysku (opcjonalnie)"
+
+#: tabdisc.cpp:50
+msgid "Disc Contents"
+msgstr "Zawartość dysku"
+
+#: tabdisc.cpp:71
+msgid "New"
+msgstr ""
+
+#: tabdisc.cpp:74
+msgid ""
+"Create a new entry\n"
+"at the end of the list"
+msgstr ""
+
+#: tabdisc.cpp:78
+msgid "Remove"
+msgstr ""
+
+#: tabdisc.cpp:81
+msgid "Remove the current entry"
+msgstr ""
+
+#: tabdisc.cpp:85
+msgid "Move Up"
+msgstr ""
+
+#: tabdisc.cpp:88
+msgid ""
+"Move the current entry\n"
+"upwards in the list"
+msgstr ""
+
+#: tabdisc.cpp:92
+msgid "Move Down"
+msgstr ""
+
+#: tabdisc.cpp:95
+msgid ""
+"Move the current entry\n"
+"downwards in the list"
+msgstr ""
+
+#: taboptions.cpp:48
+msgid "Background"
+msgstr "Tło"
+
+#: taboptions.cpp:73
+msgid "Front Picture"
+msgstr "Obraz frontu"
+
+#: taboptions.cpp:79
+msgid "Wrap image around front and back side"
+msgstr "Owiń obrazem przód i tył"
+
+#: taboptions.cpp:87
+msgid "Back Picture"
+msgstr "Obraz tyłu"
+
+#: taboptions.cpp:96
+msgid "Disc Contents Text"
+msgstr "Zawartość dysku"
+
+#: taboptions.cpp:109
+msgid "Side Text"
+msgstr "Grzbiet"
+
+#: tabproject.cpp:38
+msgid "Number of Discs"
+msgstr "Ilość dysków"
+
+#: tabproject.cpp:46
+msgid "Case"
+msgstr "Pudełko"
+
+#: tabproject.cpp:56
+msgid "Title"
+msgstr "Tytuł"
+
+#: tabproject.cpp:76
+msgid "Sub Title"
+msgstr "Podtytuł"
+
+#: tabproject.cpp:93
+msgid "Title and Sub Title Effect"
+msgstr "Efekty tytułu i podtytułu"
+
+#: textstylewidget.cpp:58
+msgid "Change the font"
+msgstr "Zmiana czcionki"
+
+#: textstylewidget.cpp:65
+msgid "Change the text color"
+msgstr "Zmiana koloru tekstu"
+
+#: textstylewidget.cpp:73
+msgid "Align the text to the left side"
+msgstr ""
+
+#: textstylewidget.cpp:77
+#, fuzzy
+msgid "Center the text horizontally"
+msgstr "Zmiana koloru tekstu"
+
+#: textstylewidget.cpp:81
+msgid "Align the text to the right side"
+msgstr ""
+
+#: textstylewidget.cpp:90
+msgid "Align the text to the top"
+msgstr ""
+
+#: textstylewidget.cpp:94
+#, fuzzy
+msgid "Center the text vertically"
+msgstr "Zmiana koloru tekstu"
+
+#: textstylewidget.cpp:98
+msgid "Align the text to the bottom"
+msgstr ""
+
+#: textstylewidget.cpp:155
+msgid "KoverArtist - Select the Text Font"
+msgstr ""
+
+#: build/rc.cpp:1
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr ""
+
+#: build/rc.cpp:2
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr ""
+
+#~ msgid ""
+#~ "_: NAME OF TRANSLATORS\n"
+#~ "Your names"
+#~ msgstr "Tomil Grabowski"
+
+#~ msgid ""
+#~ "_: EMAIL OF TRANSLATORS\n"
+#~ "Your emails"
+#~ msgstr "tomig@tomig.com"
+
+#~ msgid "Change the background color"
+#~ msgstr "Zmiana koloru tła"
+
+#~ msgid "Change the outline color"
+#~ msgstr "Zmiana koloru ramki brzegu"
+
+#~ msgid "Disc Contents Effect"
+#~ msgstr "Zawartość dysku efekty"
+
+#~ msgid "Side Text Effect"
+#~ msgstr "Grzbiet efekty"
+
+#~ msgid "General Options"
+#~ msgstr "Opcje ogólne"
+
+#~ msgid "Audio-CD And CDDB Options"
+#~ msgstr "Audio-CD oraz opcje CDDB"
+
+#, fuzzy
+#~ msgid "Cannot enter directory %1: %2"
+#~ msgstr "Nie można załadować obrazu %1"
+
+#~ msgid "Multi CD Case"
+#~ msgstr "Wielopłytowe pudełko CD"
+
+#~ msgid "Slim CD Case with Contents"
+#~ msgstr "Pudełko CD typu Slim z zawartością"
+
+#~ msgid "Slim CD Case without Contents"
+#~ msgstr "Pudełko CD typu Slim bez zawartości"
+
+#~ msgid "Standard CD Case"
+#~ msgstr "Standardowe pudełko CD"
+
+#~ msgid "Slim CD Case with Side and Contents"
+#~ msgstr "Pudełko CD typu Slim z brzegiem z zawartością"
+
+#~ msgid "Slim CD Case with Side no Contents"
+#~ msgstr "Pudełko CD typu Slim z brzegiem bez zawartości"
+
+#~ msgid "Slim DVD Case"
+#~ msgstr "Pudełko DVD typu Slim"
+
+#~ msgid "Standard DVD Case"
+#~ msgstr "Standardowe pudełko DVD"

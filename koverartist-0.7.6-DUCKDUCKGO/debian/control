@@ -1,0 +1,14 @@
+Source: koverartist
+Section: graphics
+Priority: optional
+Maintainer: Stefan Taferner <taferner@kde.org>
+Build-Depends: debhelper (>= 7.0.50~), cmake, kdelibs5-dev, linux-libc-dev, libcdio-dev, pkg-kde-tools, quilt, cdbs
+Standards-Version: 3.9.1
+Homepage: http://kde-apps.org/content/show.php?content=38195
+
+Package: koverartist
+Architecture: any
+Depends: ${shlibs:Depends}
+Description: KoverArtist is a program for the fast creation of covers.
+	For cd/dvd cases and boxes. The main idea behind it is to be able
+	to create decent looking covers with some mouseclicks.

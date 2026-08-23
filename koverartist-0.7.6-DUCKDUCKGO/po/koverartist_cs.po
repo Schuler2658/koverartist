@@ -1,0 +1,925 @@
+# translation of de.po to
+# KoverArtist German Translation.
+# Copyright (C) 2006 Stefan Taferner <taferner@kde.org>,
+# This file is distributed under the same license as the KoverArtist package.
+#
+# Stefan Taferner <taferner@kde.org>, 2006.
+# Pavel Fric <pavelfric@seznam.cz>, 2011.
+msgid ""
+msgstr ""
+"Project-Id-Version: cs\n"
+"Report-Msgid-Bugs-To: mailto: pavelfric@seznam.cz\n"
+"POT-Creation-Date: 2011-06-05 14:38+0200\n"
+"PO-Revision-Date: 2011-06-12 09:52+0200\n"
+"Last-Translator: Pavel Fric <pavelfric@seznam.cz>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Lokalize 1.2\n"
+"Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
+"X-Language: cs_CZ\n"
+"X-Source-Language: C\n"
+
+#: case.cpp:129 case.cpp:153 disc.cpp:201 disc.cpp:237 disc.cpp:256
+#: disc.cpp:306 disc.cpp:352 image.cpp:132 project.cpp:199 project.cpp:232
+#: project.cpp:448 project.cpp:510 rendererbase.cpp:287
+msgid "KoverArtist Error"
+msgstr "Chyba KoverArtist"
+
+#: case.cpp:130
+#, qt-format
+msgid ""
+"Error reading %1:\n"
+"Invalid xml element: %2"
+msgstr ""
+"Chyba při čtení %1\n"
+"Neplatný prvek XML: %2"
+
+#: case.cpp:154
+#, qt-format
+msgid ""
+"Error reading %1:\n"
+"Invalid 'Connected' value: %2"
+msgstr ""
+"Chyba při čtení %1\n"
+"Neplatná hodnota 'Connected': %2"
+
+#: case.cpp:301 disc.cpp:130 project.cpp:329 project.cpp:349 project.cpp:396
+msgid "KoverArtist Warning"
+msgstr "Varování KoverArtist"
+
+#: case.cpp:302
+msgid ""
+"KoverArtist did not find any case definitions.\n"
+"This looks like a broken installation.\n"
+"\n"
+"Only the builtin standard cd case will be\n"
+"available."
+msgstr ""
+"KoverArtist nenašel žádné vymezení obalů.\n"
+"Toto vypadá na poškozenou instalaci.\n"
+"\n"
+"Budou dostupný pouze vestavěný obal."
+
+#: cddbquery.cpp:81
+msgid ""
+"A cddb query is already active.\n"
+"Please try again afterwards."
+msgstr ""
+"Právě je činný jeden dotaz na CDDB.\n"
+"Zkuste to, prosím, později ještě jednou."
+
+#: cddbquery.cpp:82 cddbquery.cpp:142 cddbquery.cpp:176 cddbquery.cpp:180
+#: cddbquery.cpp:432 cddbquery.cpp:520 cddbquery.cpp:532 main.cpp:49
+msgid "Error"
+msgstr "Chyba"
+
+#: cddbquery.cpp:107
+msgid "Scanning local CDDB files..."
+msgstr "Prohledávají se místní soubory CDDB..."
+
+#: cddbquery.cpp:112 cddbquery.cpp:227
+#, qt-format
+msgid "Found: %1"
+msgstr "Nalezeno: %1"
+
+#: cddbquery.cpp:117
+msgid "No matching local CDDB files found."
+msgstr "Nebyly nalezeny žádné odpovídající místní soubory CDDB."
+
+#: cddbquery.cpp:122
+#, qt-format
+msgid "Querying CDDB server %1..."
+msgstr "Spojuje se se serverem CDDB %1..."
+
+#: cddbquery.cpp:138
+msgid "Scanning audio-cd..."
+msgstr "Prohledává se Audio CD..."
+
+#: cddbquery.cpp:191
+msgid "Multiple Matches Found"
+msgstr "Nalezeno více shod"
+
+#: cddbquery.cpp:192
+msgid ""
+"Multiple database entries match.\n"
+"Please select the right one."
+msgstr ""
+"Odpovídá více záznamů databáze CD.\n"
+"Zvolte, prosím, správný záznam."
+
+#: cddbquery.cpp:222 cddbquery.cpp:251
+msgid "Fetching details..."
+msgstr "Natahují se podrobnosti..."
+
+#: cddbquery.cpp:259
+#, qt-format
+msgid "Unknown CDDB reply: %1"
+msgstr "Neznámá odpověď CDDB: %1"
+
+#: cddbquery.cpp:388
+#, qt-format
+msgid "Cannot read temporary file: %1"
+msgstr "Nelze přečíst dočasný soubor: %1"
+
+#: cddbquery.cpp:431
+#, qt-format
+msgid "Cannot read %1: %2"
+msgstr "Nelze přečíst %1: %2"
+
+#: cddbquery.cpp:518
+#, qt-format
+msgid "Cannot create directory %1/%2 for cddb file storage: %3"
+msgstr "Nelze vytvořit adresář %1/%2 pro uložení souboru CDDB: %3"
+
+#: cddbquery.cpp:530
+#, qt-format
+msgid "Cannot write %1: %2"
+msgstr "Nelze zapsat %1: %2"
+
+#: cdinfo.cpp:93
+#, qt-format
+msgid "You do not have permission to read from %1"
+msgstr "Nemáte oprávnění pro čtení z %1"
+
+#: cdinfo.cpp:95
+#, qt-format
+msgid "Please insert a disc into %1 and try again"
+msgstr "Vložte, prosím, CD do %1 a zkuste to znovu"
+
+#: cdinfo.cpp:97
+#, qt-format
+msgid "%1 is busy"
+msgstr "%1 je zaneprázdněn"
+
+#: cdinfo.cpp:98
+#, qt-format
+msgid "Cannot open %1: %2"
+msgstr "Nelze otevřít %1: %2"
+
+#: cdinfo.cpp:108
+#, qt-format
+msgid "There is no audio-cd in %1"
+msgstr "V %1 není žádné Audio CD"
+
+#: cdinfo.cpp:151 cdinfo.cpp:165
+#, qt-format
+msgid "Cannot read audio-cd table of contents: %1"
+msgstr "Chyba při čtení Audio CD: %1"
+
+#: disc.cpp:131 project.cpp:397
+#, qt-format
+msgid "Unknown XML element: %1"
+msgstr "Neznámý prvek XML: %1"
+
+#: disc.cpp:165
+#, qt-format
+msgid ""
+"Cannot open disc %1\n"
+"File does not exist or is not readable"
+msgstr ""
+"Nelze otevřít disk %1\n"
+"Soubor buď neexistuje anebo je nečitelný"
+
+#: disc.cpp:202
+#, qt-format
+msgid "File %1 has unsupported document type %2"
+msgstr "Soubor %1 má nepodporovaný typ dokumentu %2"
+
+#: disc.cpp:238 disc.cpp:257 disc.cpp:307
+#, qt-format
+msgid "%1: expected XML element %2"
+msgstr "%1: očekáván prvek XML %2"
+
+#: disc.cpp:353
+#, qt-format
+msgid "Unsupported file format %1"
+msgstr "Nepodporovaný souborový formát %1"
+
+#: effectwidget.cpp:47
+msgid "No Effect"
+msgstr "Žádný účinek"
+
+#: effectwidget.cpp:48 taboptions.cpp:59
+msgid "Outline"
+msgstr "Obrys"
+
+#: effectwidget.cpp:49
+msgid "Glow"
+msgstr "Záře"
+
+#: effectwidget.cpp:50
+msgid "Shadow"
+msgstr "Stín"
+
+#: effectwidget.cpp:51
+msgid "Box"
+msgstr "Krabice"
+
+#: effectwidget.cpp:60
+msgid "Change the primary effect color"
+msgstr "Změnit hlavní barvu účinku"
+
+#: effectwidget.cpp:66
+msgid "Change the secondary effect color"
+msgstr "Změnit vedlejší barvu účinku"
+
+#: effectwidget.cpp:73
+msgid "Size"
+msgstr "Velikost"
+
+#: effectwidget.cpp:97
+msgid "Transparency"
+msgstr "Průhlednost"
+
+#: imageconfig.cpp:52
+msgid "Image Files"
+msgstr "Obrázky"
+
+#: imageconfig.cpp:52 mainwindow.cpp:678 mainwindow.cpp:949
+msgid "All Files"
+msgstr "Všechny soubory"
+
+#: imageconfig.cpp:62 imagewidget.cpp:73
+msgid "Position"
+msgstr "Poloha"
+
+#: imageconfig.cpp:67 imagewidget.cpp:78
+msgid "Centered"
+msgstr "Vystředěno"
+
+#: imageconfig.cpp:68 imagewidget.cpp:79
+msgid "Tiled"
+msgstr "Vydlážděno"
+
+#: imageconfig.cpp:69 imagewidget.cpp:80
+msgid "Centered Tiled"
+msgstr "Vystředěné dlaždice"
+
+#: imageconfig.cpp:70 imagewidget.cpp:81
+msgid "Centered Maxpect"
+msgstr "Vystředěno a přizpůsobeno"
+
+#: imageconfig.cpp:71 imagewidget.cpp:82
+msgid "Scaled"
+msgstr "Změněna velikost"
+
+#: imageconfig.cpp:72 imagewidget.cpp:83
+msgid "Scale & Crop"
+msgstr "Změněna velikost a ořezáno"
+
+#: imageconfig.cpp:78 imagewidget.cpp:91
+msgid "Image covers sides"
+msgstr "Obrázek zakrývá strany"
+
+#: image.cpp:133
+#, qt-format
+msgid ""
+"Cannot load image\n"
+"%1\n"
+"\n"
+"%2"
+msgstr ""
+"Nelze nahrát obrázek\n"
+"%1\n"
+"\n"
+"%2"
+
+#: image.cpp:134
+msgid "broken image or unknown format"
+msgstr "Poškozený obrázek nebo neznámý formát"
+
+#: imagewidget.cpp:132
+msgid "Load an image"
+msgstr "Nahrát obrázek"
+
+#: imagewidget.cpp:133
+msgid ""
+"Images (*.png *.jpg *.gif *.xpm)\n"
+"All Files (*)\n"
+msgstr ""
+"Obrázky (*.png *.jpg *.gif *.xpm)\n"
+"Všechny obrázky (*)\n"
+
+#: main.cpp:33
+msgid "KoverArtist"
+msgstr "KoverArtist"
+
+#: main.cpp:34
+msgid "A program for cd/dvd cover creation"
+msgstr "Program na vytváření obalů CD a DVD"
+
+#: main.cpp:35
+msgid "(C) 2006-2011 Stefan Taferner"
+msgstr "(C) 2006-2011 Stefan Taferner"
+
+#: main.cpp:36
+msgid "Stefan Taferner"
+msgstr "Stefan Taferner"
+
+#: main.cpp:36
+msgid "author"
+msgstr "Autor"
+
+#: main.cpp:39
+msgid "Project to open"
+msgstr "Projekt k otevření"
+
+#: main.cpp:48
+msgid "Error while loading the case definitions"
+msgstr "Chyba při nahrávání vymezení obalů"
+
+#: mainwindow.cpp:144
+msgid "Project"
+msgstr "Projekt"
+
+#: mainwindow.cpp:145
+msgid "Options"
+msgstr "Volby"
+
+#: mainwindow.cpp:214
+msgid "&New"
+msgstr "&Nový"
+
+#: mainwindow.cpp:215
+msgid "&Open..."
+msgstr "&Otevřít..."
+
+#: mainwindow.cpp:216
+msgid "&Save"
+msgstr "&Uložit"
+
+#: mainwindow.cpp:217
+msgid "Save &As..."
+msgstr "Uložit &jako..."
+
+#: mainwindow.cpp:218
+msgid "Re&vert"
+msgstr "&Vrátit"
+
+#: mainwindow.cpp:219
+msgid "&Print..."
+msgstr "&Tisk..."
+
+#: mainwindow.cpp:220
+msgid "&Quit"
+msgstr "&Ukončit"
+
+#: mainwindow.cpp:223
+msgid "&New Disc"
+msgstr "&Nový disk"
+
+#: mainwindow.cpp:224
+msgid "&Delete Disc"
+msgstr "&Odstranit disk"
+
+#: mainwindow.cpp:225
+msgid "&Clear Disc"
+msgstr "&Smazat disk"
+
+#: mainwindow.cpp:226
+msgid "Move Disc to &Front"
+msgstr "Přesunout disk do&předu"
+
+#: mainwindow.cpp:227
+msgid "Move Disc to &Back"
+msgstr "Přesunout disk do&zadu"
+
+#: mainwindow.cpp:229
+msgid "&Import &Audio-CD"
+msgstr "&Zavést &Audio CD"
+
+#: mainwindow.cpp:231
+msgid "&Import Disc"
+msgstr "&Zavést disk"
+
+#: mainwindow.cpp:232
+msgid "&Export Disc"
+msgstr "&Vyvést disk"
+
+#: mainwindow.cpp:235
+msgid "&Search for cover images..."
+msgstr "&Hledat obrázky obalů..."
+
+#: mainwindow.cpp:238
+msgid "&Settings..."
+msgstr "&Nastavení..."
+
+#: mainwindow.cpp:241
+msgid "&Redisplay"
+msgstr "&Zobrazit znovu"
+
+#: mainwindow.cpp:242
+msgid "New Window"
+msgstr "Nové okno"
+
+#: mainwindow.cpp:248
+msgid "&File"
+msgstr "&Soubor"
+
+#: mainwindow.cpp:262
+msgid "&Disc"
+msgstr "&Disk"
+
+#: mainwindow.cpp:276
+msgid "&Extras"
+msgstr "&Doplňky"
+
+#: mainwindow.cpp:279
+msgid "&Settings"
+msgstr "&Nastavení"
+
+#: mainwindow.cpp:288
+msgid "Main Toolbar"
+msgstr "Hlavní nástrojový pruh"
+
+#: mainwindow.cpp:367
+msgid "unnamed"
+msgstr "bez názvu"
+
+#: mainwindow.cpp:374
+msgid "modified"
+msgstr "pozměněno"
+
+#: mainwindow.cpp:387
+#, qt-format
+msgid "Disc %1"
+msgstr "Disk %1"
+
+#: mainwindow.cpp:461
+msgid "Confirm Close"
+msgstr "Potvrdit zavření"
+
+#: mainwindow.cpp:462
+#, qt-format
+msgid ""
+"The project \"%1\" has been modified.\n"
+"Do you want to save your changes or discard them?"
+msgstr ""
+"Projekt \"%1\" byl změněn.\n"
+"Chcete uložit své změny nebo je zahodit?"
+
+#: mainwindow.cpp:525
+msgid "Use for front side"
+msgstr "Použít pro přední stranu"
+
+#: mainwindow.cpp:526
+msgid "Use for back side"
+msgstr "Použít pro zadní stranu"
+
+#: mainwindow.cpp:528
+msgid "Cancel"
+msgstr "Zrušit"
+
+#: mainwindow.cpp:663
+msgid "Open Project - KoverArtist"
+msgstr "Otevřít projekt - KoverArtist"
+
+#: mainwindow.cpp:664 mainwindow.cpp:709
+msgid ""
+"KoverArtist Projects (*.koap)\n"
+"All Files (*)"
+msgstr ""
+"Projekty KoverArtist (*.koap)\n"
+"Všechny soubory (*)"
+
+#: mainwindow.cpp:674 mainwindow.cpp:944
+msgid "All Supported Files"
+msgstr "Všechny podporované soubory"
+
+#: mainwindow.cpp:675 mainwindow.cpp:720
+msgid "KoverArtist Projects"
+msgstr "Projekty KoverArtist"
+
+#: mainwindow.cpp:676 mainwindow.cpp:946
+msgid "KinoArtist Projects"
+msgstr "Projekty KinoArtist"
+
+#: mainwindow.cpp:677 mainwindow.cpp:947
+msgid "KMediaFactory Projects"
+msgstr "Projekty KMediaFactory"
+
+#: mainwindow.cpp:681
+msgid "Open Project"
+msgstr "Otevřít projekt"
+
+#: mainwindow.cpp:708
+msgid "Save Project - KoverArtist"
+msgstr "Uložit projekt - KoverArtist"
+
+#: mainwindow.cpp:723
+msgid "Save Project"
+msgstr "Uložit projekt"
+
+#: mainwindow.cpp:740
+#, qt-format
+msgid ""
+"A file '%1' already exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+"Soubor '%1' již existuje.\n"
+"Má se přepsat?"
+
+#: mainwindow.cpp:741
+msgid "Save file"
+msgstr "Uložit soubor"
+
+#: mainwindow.cpp:779
+msgid "Clear disc"
+msgstr "Smazat disk"
+
+#: mainwindow.cpp:780
+msgid ""
+"The current disc is not empty.\n"
+"Continue and clear it?"
+msgstr ""
+"Současný disk není prázdný.\n"
+"Má se přesto smazat?"
+
+#: mainwindow.cpp:821
+msgid "Delete disc"
+msgstr "Odstranit disk"
+
+#: mainwindow.cpp:822
+msgid ""
+"The current disc is not empty.\n"
+"Continue and delete it?"
+msgstr ""
+"Současný disk není prázdný.\n"
+"Má se přesto odstranit?"
+
+#: mainwindow.cpp:870
+msgid "Import disc"
+msgstr "Zavést disk"
+
+#: mainwindow.cpp:871
+#, qt-format
+msgid ""
+"Disc #%1 is not empty.\n"
+"Continue and replace it?"
+msgstr ""
+"Disk #%1 není prázdný.\n"
+"Má se přesto nahradit?"
+
+#: mainwindow.cpp:945 mainwindow.cpp:1013
+msgid "KoverArtist Discs"
+msgstr "Disky KoverArtist"
+
+#: mainwindow.cpp:948 mainwindow.cpp:1014
+msgid "Text Files"
+msgstr "Textové soubory"
+
+#: mainwindow.cpp:952
+msgid "Import Disc"
+msgstr "Zavést disk"
+
+#: mainwindow.cpp:1017
+msgid "Export disc"
+msgstr "Vyvést disk"
+
+#: mainwindow.cpp:1057
+msgid "Please set a title and try again."
+msgstr "Nejprve, prosím, zadejte nějaký název, a pak to zkuste znovu."
+
+#: mainwindow.cpp:1064
+msgid ""
+"The cover search is performed by querying an internet search engine for "
+"images, using the title and subtitle as keywords. You can then drag&drop the "
+"selected image(s) from the browser into the KoverArtist window."
+msgstr ""
+"Při hledání obrázku obalu jsou obrázky hledání za použití internetového "
+"vyhledávacího stroje. Jako klíčových slov je použito názvu a podnázvu. "
+"Odpovídající obrázky potom můžete z prohlížeče přetáhnout a upustit v okně "
+"KoverArtist."
+
+#: mainwindow.cpp:1069
+msgid "Search For Cover Images"
+msgstr "Hledat obrázky obalů"
+
+#: mainwindow.cpp:1074
+msgid "Starting external browser..."
+msgstr "Spouští se prohlížeč..."
+
+#: mainwindow.cpp:1201
+msgid "unnamed.koap"
+msgstr "nepojmenovaný.koap"
+
+#: prefcddb.cpp:56
+msgid "Set project title from CDDB information if the project title is empty."
+msgstr "Nastavit název projektu z informací CDDB, pokud je tento prázdný."
+
+#: prefcddb.cpp:66
+msgid "Audio-CD Device"
+msgstr "Zařízení Audio CD"
+
+#: prefcddb.cpp:70
+msgid "Device"
+msgstr "Zařízení"
+
+#: prefcddb.cpp:83
+msgid "CDDB Access Mode"
+msgstr "Režim přístupu k CDDB"
+
+#: prefcddb.cpp:95
+msgid "Only local"
+msgstr "Jen místní"
+
+#: prefcddb.cpp:96
+msgid "Only remote"
+msgstr "Jen vzdálený"
+
+#: prefcddb.cpp:97
+msgid "Local and remote"
+msgstr "Místní a vzdálený"
+
+#: prefcddb.cpp:112
+msgid "Server For Remote CDDB Queries"
+msgstr "Server pro dotazy na CDDB"
+
+#: prefcddb.cpp:116
+msgid "CDDB-Server"
+msgstr "Server CDDB"
+
+#: prefcddb.cpp:124
+msgid "Port"
+msgstr "Přípojka"
+
+#: prefcddb.cpp:132
+msgid "Mirrors"
+msgstr "Zrcadlové servery"
+
+#: prefcddb.cpp:136
+msgid "Select a mirror..."
+msgstr "Vybrat zrcadlový server..."
+
+#: prefcddb.cpp:150
+msgid "Local CDDB Cache Directories"
+msgstr "Místní adresáře CDDB"
+
+#: prefcddb.cpp:157
+msgid ""
+"Audio-CD and CDDB support was disabled during compile time.\n"
+"Either manually during configure or because your system is not supported."
+msgstr ""
+"Podpora pro Audio CD a vyhledávání v CDDB byla po čas překladu vypnuta.\n"
+"Buď ručně při nastavování nebo protože váš systém není podporován."
+
+#: prefcddb.cpp:232
+msgid "Select a CDDB Mirror"
+msgstr "Vybrat zrcadlový server CDDB"
+
+#: prefcddb.cpp:233
+msgid ""
+"Please select a CDDB mirror from\n"
+"the list below:"
+msgstr ""
+"Vyberte, prosím, zrcadlový server\n"
+"s databází CD (CDDB) ze seznamu:"
+
+#: pref.cpp:45
+msgid "KoverArtist Preferences"
+msgstr "Nastavení KoverArtist"
+
+#: pref.cpp:58 taboptions.cpp:42
+msgid "General"
+msgstr "Obecné"
+
+#: pref.cpp:63
+msgid "Audio-CDs"
+msgstr "Audio CD"
+
+#: prefgeneral.cpp:44
+msgid "Copy pictures into the project directory when the project is saved."
+msgstr "Při uložení projektu zkopírovat obrázky do adresáře s projektem."
+
+#: prefgeneral.cpp:48
+msgid "When loading pictures, remove black borders on both sides."
+msgstr "Při nahrávání obrázků odstranit černé okraje na obou stranách."
+
+#: prefgeneral.cpp:54
+#, qt-format
+msgid "URL for searching cover images (%1 is replaced by the search string):"
+msgstr ""
+"Adresa (URL) pro hledání obrázků obalů (%1 je nahrazena hledaným textem):"
+
+#: prefgeneral.cpp:93
+#, qt-format
+msgid "The image search url must contain a %1"
+msgstr "Adresa (URL) pro hledání obrázků obalů musí obsahovat %1"
+
+#: project.cpp:179
+#, qt-format
+msgid ""
+"Cannot open project %1\n"
+"File does not exist or is not readable"
+msgstr ""
+"Nelze otevřít projekt %1\n"
+"Soubor buď neexistuje anebo je nečitelný"
+
+#: project.cpp:200
+#, qt-format
+msgid ""
+"Cannot load project from %1:\n"
+"Invalid file format %2"
+msgstr ""
+"Nelze nahrát projekt z %1:\n"
+"Neznámý formát souboru %2"
+
+#: project.cpp:233
+#, qt-format
+msgid ""
+"Cannot load project from %1:\n"
+"Unknown document type %2"
+msgstr ""
+"Nelze nahrát projekt z %1:\n"
+"Neznámý typ dokumentu %2"
+
+#: project.cpp:330
+#, qt-format
+msgid "Unknown case: %1"
+msgstr "Neznámý obal: %1"
+
+#: project.cpp:350
+#, qt-format
+msgid "Unknown image type: %1"
+msgstr "Neznámý typ obrázku: %1"
+
+#: project.cpp:449
+#, qt-format
+msgid ""
+"Cannot copy file %1\n"
+"to %2:\n"
+"%3"
+msgstr ""
+"Nelze kopírovat soubor %1\n"
+"\n"
+"do %2:\n"
+"\n"
+"%3"
+
+#: project.cpp:450
+msgid "Target file exists"
+msgstr "Cílový soubor již existuje"
+
+#: project.cpp:511
+#, qt-format
+msgid ""
+"Cannot save project as %1:\n"
+"Invalid file format %2"
+msgstr ""
+"Projekt nelze uložit jako %1:\n"
+"Neplatný formát souboru %2"
+
+#: rendererbase.cpp:288
+#, qt-format
+msgid ""
+"Internal error: invalid\n"
+"image position #%1 %2"
+msgstr ""
+"Vnitřní chyba: neplatná\n"
+"poloha obrázku #%1 %2"
+
+#: tabdisc.cpp:37
+msgid "Disc Title (optional)"
+msgstr "Název disku (volitelné)"
+
+#: tabdisc.cpp:50
+msgid "Disc Contents"
+msgstr "Obsah disku"
+
+#: tabdisc.cpp:71
+msgid "New"
+msgstr "Nový"
+
+#: tabdisc.cpp:74
+msgid ""
+"Create a new entry\n"
+"at the end of the list"
+msgstr ""
+"Vytvořit nový záznam\n"
+"na konci seznamu"
+
+#: tabdisc.cpp:78
+msgid "Remove"
+msgstr "Odstranit"
+
+#: tabdisc.cpp:81
+msgid "Remove the current entry"
+msgstr "Odstranit nynější záznam"
+
+#: tabdisc.cpp:85
+msgid "Move Up"
+msgstr "Posunout nahoru"
+
+#: tabdisc.cpp:88
+msgid ""
+"Move the current entry\n"
+"upwards in the list"
+msgstr ""
+"Posunout nynější záznam\n"
+"v seznamu nahoru"
+
+#: tabdisc.cpp:92
+msgid "Move Down"
+msgstr "Přesunout dolů"
+
+#: tabdisc.cpp:95
+msgid ""
+"Move the current entry\n"
+"downwards in the list"
+msgstr ""
+"Posunout nynější záznam\n"
+"v seznamu  dolů"
+
+#: taboptions.cpp:48
+msgid "Background"
+msgstr "Pozadí"
+
+#: taboptions.cpp:73
+msgid "Front Picture"
+msgstr "Obrázek na přední straně"
+
+#: taboptions.cpp:79
+msgid "Wrap image around front and back side"
+msgstr "Použít obrázek pro přední a zadní stranu"
+
+#: taboptions.cpp:87
+msgid "Back Picture"
+msgstr "Obrázek na zadní straně"
+
+#: taboptions.cpp:96
+msgid "Disc Contents Text"
+msgstr "Text s obsahem disku"
+
+#: taboptions.cpp:109
+msgid "Side Text"
+msgstr "Text strany"
+
+#: tabproject.cpp:38
+msgid "Number of Discs"
+msgstr "Počet disků"
+
+#: tabproject.cpp:46
+msgid "Case"
+msgstr "Obal"
+
+#: tabproject.cpp:56
+msgid "Title"
+msgstr "Název"
+
+#: tabproject.cpp:76
+msgid "Sub Title"
+msgstr "Podnázev"
+
+#: tabproject.cpp:93
+msgid "Title and Sub Title Effect"
+msgstr "Účinek pro název a podnázev"
+
+#: textstylewidget.cpp:58
+msgid "Change the font"
+msgstr "Změnit písmo"
+
+#: textstylewidget.cpp:65
+msgid "Change the text color"
+msgstr "Změnit barvu písma"
+
+#: textstylewidget.cpp:73
+msgid "Align the text to the left side"
+msgstr "Zarovnat text na levou stranu"
+
+#: textstylewidget.cpp:77
+msgid "Center the text horizontally"
+msgstr "Zarovnat text vodorovně na střed"
+
+#: textstylewidget.cpp:81
+msgid "Align the text to the right side"
+msgstr "Zarovnat text na pravou stranu"
+
+#: textstylewidget.cpp:90
+msgid "Align the text to the top"
+msgstr "Zarovnat text nahoru"
+
+#: textstylewidget.cpp:94
+msgid "Center the text vertically"
+msgstr "Zarovnat text svisle na střed"
+
+#: textstylewidget.cpp:98
+msgid "Align the text to the bottom"
+msgstr "Zarovnat text dolů"
+
+#: textstylewidget.cpp:155
+msgid "KoverArtist - Select the Text Font"
+msgstr "KoverArtist - Vybrat písmo textu"
+
+#: build/rc.cpp:1
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Pavel Fric"
+
+#: build/rc.cpp:2
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "fripohled.blogspot.com"
+

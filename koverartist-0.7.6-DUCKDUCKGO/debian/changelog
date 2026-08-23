@@ -1,0 +1,51 @@
+koverartist (0.7.6) natty; urgency=low
+
+  * Fixed a segfault when opening a project with an existing project open and a disc tab active
+    (thanks to filochard for reporting).
+  * (Re)activated help menu.
+
+ -- Stefan Taferner <taferner@kde.org>  Sat, 9 Jul 2011 13:59:00 +0200
+
+koverartist (0.7.5) natty; urgency=low
+
+  * Fixed a segfault around cddb lookup (thanks to filochard for reporting)
+
+ -- Stefan Taferner <taferner@kde.org>  Thu, 7 Jul 2011 21:09:00 +0200
+
+koverartist (0.7.4) natty; urgency=low
+
+  * Added missing "Hide title text on front side" option. Thanks to filochard for reporting!
+  * Allow program start even if no case definitions are found.
+  * Use the default case if a loaded project uses an unknown case.
+  * Fixed switching to the new disc's tab page when a new disc is added.
+  * Fixed disc tabs handling when the number of discs is changed in the project page.
+  * Fixed a crash when loading a project when a current project exists.
+  * Fixed image file names in saved projects.
+
+ -- Stefan Taferner <taferner@kde.org>  Wed, 6 Jul 2011 17:40:00 +0200
+
+koverartist (0.7.3) natty; urgency=low
+
+  * More launchpad build fixes
+
+ -- Stefan Taferner <taferner@kde.org>  Wed, 29 Jun 2011 22:19:00 +0200
+
+koverartist (0.7.2) natty; urgency=low
+
+  * Fixed launchpad build dependencies
+
+ -- Stefan Taferner <taferner@kde.org>  Sun, 19 Jun 2011 12:28:00 +0200
+
+koverartist (0.7.1-1) natty; urgency=low
+
+  * Added Czech translation (thanks to Pavel Fric).
+  * Added Netherland translation (thanks to Roger Gabriels).
+  * Added Debian package structure.
+
+ -- Stefan Taferner <taferner@kde.org>  Sat, 18 Jun 2011 21:20:00 +0200
+
+koverartist (0.7-1) natty; urgency=low
+
+  * KDE 4 port. Finally.
+
+ -- Stefan Taferner <taferner@kde.org>  Sat, 11 Jun 2011 11:44:54 +0200

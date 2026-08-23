@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=KoverArtist
+Comment=Create CD cover artwork
+Exec=koverartist
+Icon=koverartist
+Terminal=false
+Categories=AudioVideo;Graphics;

@@ -1,0 +1,1144 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Linux - 7.0.0-29-generic - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/3.31.11/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/3.31.11/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-TMxxp1"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-TMxxp1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-TMxxp1'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6f1ea/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6f1ea.dir/build.make CMakeFiles/cmTC_6f1ea.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-TMxxp1'
+        Building C object CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-redhat-linux
+        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,objc,obj-c++,ada,go,d,m2,cobol,lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-15.3.1-build/gcc-15.3.1-20260722/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none,amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.3.1 20260722 (Red Hat 15.3.1-1) (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_6f1ea.dir/'
+         /usr/libexec/gcc/x86_64-redhat-linux/15/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_6f1ea.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccNuXd1T.s
+        GNU C23 (GCC) version 15.3.1 20260722 (Red Hat 15.3.1-1) (x86_64-redhat-linux)
+        	compiled by GNU C version 15.3.1 20260722 (Red Hat 15.3.1-1), GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/15/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/15/../../../../x86_64-redhat-linux/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/x86_64-redhat-linux/15/include
+         /usr/local/include
+         /usr/include
+        End of search list.
+        Compiler executable checksum: b6d06782ac349746183191406f67de49
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_6f1ea.dir/'
+         as -v --64 -o CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o /tmp/ccNuXd1T.s
+        GNU assembler version 2.45.1 (x86_64-redhat-linux) using BFD version version 2.45.1-5.fc43
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_6f1ea
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6f1ea.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-redhat-linux/15/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-redhat-linux
+        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,objc,obj-c++,ada,go,d,m2,cobol,lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-15.3.1-build/gcc-15.3.1-20260722/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none,amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.3.1 20260722 (Red Hat 15.3.1-1) (GCC) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_6f1ea' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_6f1ea.'
+         /usr/libexec/gcc/x86_64-redhat-linux/15/collect2 -plugin /usr/libexec/gcc/x86_64-redhat-linux/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccCNwW3w.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_6f1ea /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/15 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-redhat-linux/15/crtend.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crtn.o
+        collect2 version 15.3.1 20260722 (Red Hat 15.3.1-1)
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-redhat-linux/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccCNwW3w.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_6f1ea /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/15 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-redhat-linux/15/crtend.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crtn.o
+        GNU ld version 2.45.1-5.fc43
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_6f1ea' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_6f1ea.'
+        /usr/bin/cc  -v -Wl,-v -rdynamic CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o -o cmTC_6f1ea
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-TMxxp1'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/x86_64-redhat-linux/15/include]
+          add: [/usr/local/include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/x86_64-redhat-linux/15/include] ==> [/usr/lib/gcc/x86_64-redhat-linux/15/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/lib/gcc/x86_64-redhat-linux/15/include;/usr/local/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-TMxxp1']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6f1ea/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_6f1ea.dir/build.make CMakeFiles/cmTC_6f1ea.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-TMxxp1']
+        ignore line: [Building C object CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-redhat-linux]
+        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran objc obj-c++ ada go d m2 cobol lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-15.3.1-build/gcc-15.3.1-20260722/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.3.1 20260722 (Red Hat 15.3.1-1) (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_6f1ea.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-redhat-linux/15/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_6f1ea.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccNuXd1T.s]
+        ignore line: [GNU C23 (GCC) version 15.3.1 20260722 (Red Hat 15.3.1-1) (x86_64-redhat-linux)]
+        ignore line: [	compiled by GNU C version 15.3.1 20260722 (Red Hat 15.3.1-1)  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/15/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/15/../../../../x86_64-redhat-linux/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/x86_64-redhat-linux/15/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: b6d06782ac349746183191406f67de49]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_6f1ea.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o /tmp/ccNuXd1T.s]
+        ignore line: [GNU assembler version 2.45.1 (x86_64-redhat-linux) using BFD version version 2.45.1-5.fc43]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_6f1ea]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6f1ea.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-redhat-linux/15/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-redhat-linux]
+        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran objc obj-c++ ada go d m2 cobol lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-15.3.1-build/gcc-15.3.1-20260722/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.3.1 20260722 (Red Hat 15.3.1-1) (GCC) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_6f1ea' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_6f1ea.']
+        link line: [ /usr/libexec/gcc/x86_64-redhat-linux/15/collect2 -plugin /usr/libexec/gcc/x86_64-redhat-linux/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccCNwW3w.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_6f1ea /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/15 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-redhat-linux/15/crtend.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-redhat-linux/15/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-redhat-linux/15/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/15/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccCNwW3w.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--no-add-needed] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-export-dynamic] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_6f1ea] ==> ignore
+          arg [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o]
+          arg [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o]
+          arg [/usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o]
+          arg [-L/usr/lib/gcc/x86_64-redhat-linux/15] ==> dir [/usr/lib/gcc/x86_64-redhat-linux/15]
+          arg [-L/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64] ==> dir [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/usr/lib/gcc/x86_64-redhat-linux/15/../../..] ==> dir [/usr/lib/gcc/x86_64-redhat-linux/15/../../..]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [/usr/lib/gcc/x86_64-redhat-linux/15/crtend.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/15/crtend.o]
+          arg [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crtn.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crtn.o]
+        ignore line: [collect2 version 15.3.1 20260722 (Red Hat 15.3.1-1)]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-redhat-linux/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccCNwW3w.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_6f1ea /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/15 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_6f1ea.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-redhat-linux/15/crtend.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crtn.o]
+        linker tool for 'C': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o] ==> [/usr/lib64/crt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o] ==> [/usr/lib64/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crtn.o] ==> [/usr/lib64/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-redhat-linux/15] ==> [/usr/lib/gcc/x86_64-redhat-linux/15]
+        collapse library dir [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64] ==> [/usr/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/usr/lib/gcc/x86_64-redhat-linux/15/../../..] ==> [/usr/lib]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/usr/lib64/crt1.o;/usr/lib64/crti.o;/usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o;/usr/lib/gcc/x86_64-redhat-linux/15/crtend.o;/usr/lib64/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-redhat-linux/15;/usr/lib64;/lib64;/usr/lib;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Running the C compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld version 2.45.1-5.fc43
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-vndNKY"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-vndNKY"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-vndNKY'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e614a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e614a.dir/build.make CMakeFiles/cmTC_e614a.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-vndNKY'
+        Building CXX object CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-redhat-linux
+        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,objc,obj-c++,ada,go,d,m2,cobol,lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-15.3.1-build/gcc-15.3.1-20260722/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none,amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.3.1 20260722 (Red Hat 15.3.1-1) (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e614a.dir/'
+         /usr/libexec/gcc/x86_64-redhat-linux/15/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_e614a.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccVfcXrQ.s
+        GNU C++17 (GCC) version 15.3.1 20260722 (Red Hat 15.3.1-1) (x86_64-redhat-linux)
+        	compiled by GNU C version 15.3.1 20260722 (Red Hat 15.3.1-1), GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/15/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/15/../../../../x86_64-redhat-linux/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/x86_64-redhat-linux/15/../../../../include/c++/15
+         /usr/lib/gcc/x86_64-redhat-linux/15/../../../../include/c++/15/x86_64-redhat-linux
+         /usr/lib/gcc/x86_64-redhat-linux/15/../../../../include/c++/15/backward
+         /usr/lib/gcc/x86_64-redhat-linux/15/include
+         /usr/local/include
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 9fe5e9751c97a4f8c8cd8bfef809772b
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e614a.dir/'
+         as -v --64 -o CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccVfcXrQ.s
+        GNU assembler version 2.45.1 (x86_64-redhat-linux) using BFD version version 2.45.1-5.fc43
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_e614a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e614a.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-redhat-linux/15/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-redhat-linux
+        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,objc,obj-c++,ada,go,d,m2,cobol,lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-15.3.1-build/gcc-15.3.1-20260722/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none,amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.3.1 20260722 (Red Hat 15.3.1-1) (GCC) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_e614a' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e614a.'
+         /usr/libexec/gcc/x86_64-redhat-linux/15/collect2 -plugin /usr/libexec/gcc/x86_64-redhat-linux/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccuQAgLl.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_e614a /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/15 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/15/crtend.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crtn.o
+        collect2 version 15.3.1 20260722 (Red Hat 15.3.1-1)
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-redhat-linux/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccuQAgLl.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_e614a /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/15 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/15/crtend.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crtn.o
+        GNU ld version 2.45.1-5.fc43
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_e614a' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e614a.'
+        /usr/bin/c++  -v -Wl,-v -rdynamic CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_e614a
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-vndNKY'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../include/c++/15]
+          add: [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../include/c++/15/x86_64-redhat-linux]
+          add: [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../include/c++/15/backward]
+          add: [/usr/lib/gcc/x86_64-redhat-linux/15/include]
+          add: [/usr/local/include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../include/c++/15] ==> [/usr/include/c++/15]
+        collapse include dir [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../include/c++/15/x86_64-redhat-linux] ==> [/usr/include/c++/15/x86_64-redhat-linux]
+        collapse include dir [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../include/c++/15/backward] ==> [/usr/include/c++/15/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-redhat-linux/15/include] ==> [/usr/lib/gcc/x86_64-redhat-linux/15/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/15;/usr/include/c++/15/x86_64-redhat-linux;/usr/include/c++/15/backward;/usr/lib/gcc/x86_64-redhat-linux/15/include;/usr/local/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-vndNKY']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e614a/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_e614a.dir/build.make CMakeFiles/cmTC_e614a.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-vndNKY']
+        ignore line: [Building CXX object CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-redhat-linux]
+        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran objc obj-c++ ada go d m2 cobol lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-15.3.1-build/gcc-15.3.1-20260722/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.3.1 20260722 (Red Hat 15.3.1-1) (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e614a.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-redhat-linux/15/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_e614a.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccVfcXrQ.s]
+        ignore line: [GNU C++17 (GCC) version 15.3.1 20260722 (Red Hat 15.3.1-1) (x86_64-redhat-linux)]
+        ignore line: [	compiled by GNU C version 15.3.1 20260722 (Red Hat 15.3.1-1)  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/15/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/15/../../../../x86_64-redhat-linux/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/x86_64-redhat-linux/15/../../../../include/c++/15]
+        ignore line: [ /usr/lib/gcc/x86_64-redhat-linux/15/../../../../include/c++/15/x86_64-redhat-linux]
+        ignore line: [ /usr/lib/gcc/x86_64-redhat-linux/15/../../../../include/c++/15/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-redhat-linux/15/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 9fe5e9751c97a4f8c8cd8bfef809772b]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e614a.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccVfcXrQ.s]
+        ignore line: [GNU assembler version 2.45.1 (x86_64-redhat-linux) using BFD version version 2.45.1-5.fc43]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_e614a]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e614a.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-redhat-linux/15/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-redhat-linux]
+        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran objc obj-c++ ada go d m2 cobol lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-15.3.1-build/gcc-15.3.1-20260722/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.3.1 20260722 (Red Hat 15.3.1-1) (GCC) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/15/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/15/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/15/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_e614a' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e614a.']
+        link line: [ /usr/libexec/gcc/x86_64-redhat-linux/15/collect2 -plugin /usr/libexec/gcc/x86_64-redhat-linux/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccuQAgLl.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_e614a /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/15 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/15/crtend.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-redhat-linux/15/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-redhat-linux/15/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/15/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccuQAgLl.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--no-add-needed] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-export-dynamic] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_e614a] ==> ignore
+          arg [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o]
+          arg [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o]
+          arg [/usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o]
+          arg [-L/usr/lib/gcc/x86_64-redhat-linux/15] ==> dir [/usr/lib/gcc/x86_64-redhat-linux/15]
+          arg [-L/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64] ==> dir [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/usr/lib/gcc/x86_64-redhat-linux/15/../../..] ==> dir [/usr/lib/gcc/x86_64-redhat-linux/15/../../..]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib/gcc/x86_64-redhat-linux/15/crtend.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/15/crtend.o]
+          arg [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crtn.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crtn.o]
+        ignore line: [collect2 version 15.3.1 20260722 (Red Hat 15.3.1-1)]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-redhat-linux/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccuQAgLl.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_e614a /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/15 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_e614a.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/15/crtend.o /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o] ==> [/usr/lib64/crt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o] ==> [/usr/lib64/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crtn.o] ==> [/usr/lib64/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-redhat-linux/15] ==> [/usr/lib/gcc/x86_64-redhat-linux/15]
+        collapse library dir [/usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64] ==> [/usr/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/usr/lib/gcc/x86_64-redhat-linux/15/../../..] ==> [/usr/lib]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/usr/lib64/crt1.o;/usr/lib64/crti.o;/usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o;/usr/lib/gcc/x86_64-redhat-linux/15/crtend.o;/usr/lib64/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-redhat-linux/15;/usr/lib64;/lib64;/usr/lib;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld version 2.45.1-5.fc43
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CheckSymbolExists.cmake:163 (try_compile)"
+      - "/usr/share/cmake/Modules/CheckCXXSymbolExists.cmake:74 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "/usr/share/cmake/Modules/FindQt4.cmake:756 (CHECK_CXX_SYMBOL_EXISTS)"
+      - "CMakeLists.txt:15 (find_package)"
+    checks:
+      - "Looking for Q_WS_X11"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-aHEIYD"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-aHEIYD"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+    buildResult:
+      variable: "Q_WS_X11"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-aHEIYD'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c53a6/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c53a6.dir/build.make CMakeFiles/cmTC_c53a6.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-aHEIYD'
+        Building CXX object CMakeFiles/cmTC_c53a6.dir/CheckSymbolExists.cxx.o
+        /usr/bin/c++    -o CMakeFiles/cmTC_c53a6.dir/CheckSymbolExists.cxx.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-aHEIYD/CheckSymbolExists.cxx
+        Linking CXX executable cmTC_c53a6
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c53a6.dir/link.txt --verbose=1
+        /usr/bin/c++ -rdynamic CMakeFiles/cmTC_c53a6.dir/CheckSymbolExists.cxx.o -o cmTC_c53a6
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-aHEIYD'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CheckSymbolExists.cmake:163 (try_compile)"
+      - "/usr/share/cmake/Modules/CheckCXXSymbolExists.cmake:74 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "/usr/share/cmake/Modules/FindQt4.cmake:757 (CHECK_CXX_SYMBOL_EXISTS)"
+      - "CMakeLists.txt:15 (find_package)"
+    checks:
+      - "Looking for Q_WS_WIN"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-NzgXYA"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-NzgXYA"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+    buildResult:
+      variable: "Q_WS_WIN"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-NzgXYA'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_80e7b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_80e7b.dir/build.make CMakeFiles/cmTC_80e7b.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-NzgXYA'
+        Building CXX object CMakeFiles/cmTC_80e7b.dir/CheckSymbolExists.cxx.o
+        /usr/bin/c++    -o CMakeFiles/cmTC_80e7b.dir/CheckSymbolExists.cxx.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-NzgXYA/CheckSymbolExists.cxx
+        /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-NzgXYA/CheckSymbolExists.cxx: In function 'int main(int, char**)':
+        /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-NzgXYA/CheckSymbolExists.cxx:8:19: error: 'Q_WS_WIN' was not declared in this scope
+            8 |   return ((int*)(&Q_WS_WIN))[argc];
+              |                   ^~~~~~~~
+        gmake[1]: *** [CMakeFiles/cmTC_80e7b.dir/build.make:81: CMakeFiles/cmTC_80e7b.dir/CheckSymbolExists.cxx.o] Error 1
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-NzgXYA'
+        gmake: *** [Makefile:134: cmTC_80e7b/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CheckSymbolExists.cmake:163 (try_compile)"
+      - "/usr/share/cmake/Modules/CheckCXXSymbolExists.cmake:74 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "/usr/share/cmake/Modules/FindQt4.cmake:758 (CHECK_CXX_SYMBOL_EXISTS)"
+      - "CMakeLists.txt:15 (find_package)"
+    checks:
+      - "Looking for Q_WS_QWS"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-BF6pSG"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-BF6pSG"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+    buildResult:
+      variable: "Q_WS_QWS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-BF6pSG'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c628b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c628b.dir/build.make CMakeFiles/cmTC_c628b.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-BF6pSG'
+        Building CXX object CMakeFiles/cmTC_c628b.dir/CheckSymbolExists.cxx.o
+        /usr/bin/c++    -o CMakeFiles/cmTC_c628b.dir/CheckSymbolExists.cxx.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-BF6pSG/CheckSymbolExists.cxx
+        /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-BF6pSG/CheckSymbolExists.cxx: In function 'int main(int, char**)':
+        /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-BF6pSG/CheckSymbolExists.cxx:8:19: error: 'Q_WS_QWS' was not declared in this scope
+            8 |   return ((int*)(&Q_WS_QWS))[argc];
+              |                   ^~~~~~~~
+        gmake[1]: *** [CMakeFiles/cmTC_c628b.dir/build.make:81: CMakeFiles/cmTC_c628b.dir/CheckSymbolExists.cxx.o] Error 1
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-BF6pSG'
+        gmake: *** [Makefile:134: cmTC_c628b/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CheckSymbolExists.cmake:163 (try_compile)"
+      - "/usr/share/cmake/Modules/CheckCXXSymbolExists.cmake:74 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "/usr/share/cmake/Modules/FindQt4.cmake:759 (CHECK_CXX_SYMBOL_EXISTS)"
+      - "CMakeLists.txt:15 (find_package)"
+    checks:
+      - "Looking for Q_WS_MAC"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-WzYjYf"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-WzYjYf"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+    buildResult:
+      variable: "Q_WS_MAC"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-WzYjYf'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_54f84/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_54f84.dir/build.make CMakeFiles/cmTC_54f84.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-WzYjYf'
+        Building CXX object CMakeFiles/cmTC_54f84.dir/CheckSymbolExists.cxx.o
+        /usr/bin/c++    -o CMakeFiles/cmTC_54f84.dir/CheckSymbolExists.cxx.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-WzYjYf/CheckSymbolExists.cxx
+        /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-WzYjYf/CheckSymbolExists.cxx: In function 'int main(int, char**)':
+        /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-WzYjYf/CheckSymbolExists.cxx:8:19: error: 'Q_WS_MAC' was not declared in this scope
+            8 |   return ((int*)(&Q_WS_MAC))[argc];
+              |                   ^~~~~~~~
+        gmake[1]: *** [CMakeFiles/cmTC_54f84.dir/build.make:81: CMakeFiles/cmTC_54f84.dir/CheckSymbolExists.cxx.o] Error 1
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-WzYjYf'
+        gmake: *** [Makefile:134: cmTC_54f84/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CheckLibraryExists.cmake:78 (try_compile)"
+      - "/usr/share/kde4/apps/cmake/modules/FindX11.cmake:316 (CHECK_LIBRARY_EXISTS)"
+      - "/usr/share/kde4/apps/cmake/modules/Qt4ConfigDependentSettings.cmake:30 (FIND_PACKAGE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindQt4.cmake:1207 (INCLUDE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindKDE4Internal.cmake:392 (find_package)"
+      - "/usr/share/cmake/Modules/FindKDE4.cmake:98 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    checks:
+      - "Looking for XOpenDisplay in /usr/lib64/libX11.so;/usr/lib64/libXext.so;/usr/lib64/libXft.so;/usr/lib64/libXau.so;/usr/lib64/libXpm.so"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-Lo40S5"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-Lo40S5"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_MODULE_PATH: "/usr/share/kde4/apps/cmake/modules;/usr/share/kde4/apps/cmake/modules"
+    buildResult:
+      variable: "X11_LIB_X11_SOLO"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-Lo40S5'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_93bd1/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_93bd1.dir/build.make CMakeFiles/cmTC_93bd1.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-Lo40S5'
+        Building C object CMakeFiles/cmTC_93bd1.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=XOpenDisplay -o CMakeFiles/cmTC_93bd1.dir/CheckFunctionExists.c.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-Lo40S5/CheckFunctionExists.c
+        Linking C executable cmTC_93bd1
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_93bd1.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=XOpenDisplay -rdynamic CMakeFiles/cmTC_93bd1.dir/CheckFunctionExists.c.o -o cmTC_93bd1  /usr/lib64/libX11.so /usr/lib64/libXext.so /usr/lib64/libXft.so /usr/lib64/libXau.so /usr/lib64/libXpm.so
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-Lo40S5'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CheckFunctionExists.cmake:93 (try_compile)"
+      - "/usr/share/kde4/apps/cmake/modules/FindX11.cmake:331 (CHECK_FUNCTION_EXISTS)"
+      - "/usr/share/kde4/apps/cmake/modules/Qt4ConfigDependentSettings.cmake:30 (FIND_PACKAGE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindQt4.cmake:1207 (INCLUDE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindKDE4Internal.cmake:392 (find_package)"
+      - "/usr/share/cmake/Modules/FindKDE4.cmake:98 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    checks:
+      - "Looking for gethostbyname"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-hUMu2I"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-hUMu2I"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_MODULE_PATH: "/usr/share/kde4/apps/cmake/modules;/usr/share/kde4/apps/cmake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_GETHOSTBYNAME"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-hUMu2I'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5ce5d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5ce5d.dir/build.make CMakeFiles/cmTC_5ce5d.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-hUMu2I'
+        Building C object CMakeFiles/cmTC_5ce5d.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=gethostbyname -o CMakeFiles/cmTC_5ce5d.dir/CheckFunctionExists.c.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-hUMu2I/CheckFunctionExists.c
+        Linking C executable cmTC_5ce5d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5ce5d.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=gethostbyname -rdynamic CMakeFiles/cmTC_5ce5d.dir/CheckFunctionExists.c.o -o cmTC_5ce5d
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-hUMu2I'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CheckFunctionExists.cmake:93 (try_compile)"
+      - "/usr/share/kde4/apps/cmake/modules/FindX11.cmake:345 (CHECK_FUNCTION_EXISTS)"
+      - "/usr/share/kde4/apps/cmake/modules/Qt4ConfigDependentSettings.cmake:30 (FIND_PACKAGE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindQt4.cmake:1207 (INCLUDE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindKDE4Internal.cmake:392 (find_package)"
+      - "/usr/share/cmake/Modules/FindKDE4.cmake:98 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    checks:
+      - "Looking for connect"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-tmcoiu"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-tmcoiu"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_MODULE_PATH: "/usr/share/kde4/apps/cmake/modules;/usr/share/kde4/apps/cmake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_CONNECT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-tmcoiu'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a1c1c/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a1c1c.dir/build.make CMakeFiles/cmTC_a1c1c.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-tmcoiu'
+        Building C object CMakeFiles/cmTC_a1c1c.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=connect -o CMakeFiles/cmTC_a1c1c.dir/CheckFunctionExists.c.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-tmcoiu/CheckFunctionExists.c
+        Linking C executable cmTC_a1c1c
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a1c1c.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=connect -rdynamic CMakeFiles/cmTC_a1c1c.dir/CheckFunctionExists.c.o -o cmTC_a1c1c
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-tmcoiu'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CheckFunctionExists.cmake:93 (try_compile)"
+      - "/usr/share/kde4/apps/cmake/modules/FindX11.cmake:354 (CHECK_FUNCTION_EXISTS)"
+      - "/usr/share/kde4/apps/cmake/modules/Qt4ConfigDependentSettings.cmake:30 (FIND_PACKAGE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindQt4.cmake:1207 (INCLUDE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindKDE4Internal.cmake:392 (find_package)"
+      - "/usr/share/cmake/Modules/FindKDE4.cmake:98 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    checks:
+      - "Looking for remove"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-YLEw1X"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-YLEw1X"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_MODULE_PATH: "/usr/share/kde4/apps/cmake/modules;/usr/share/kde4/apps/cmake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_REMOVE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-YLEw1X'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_60bc9/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_60bc9.dir/build.make CMakeFiles/cmTC_60bc9.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-YLEw1X'
+        Building C object CMakeFiles/cmTC_60bc9.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=remove -o CMakeFiles/cmTC_60bc9.dir/CheckFunctionExists.c.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-YLEw1X/CheckFunctionExists.c
+        Linking C executable cmTC_60bc9
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_60bc9.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=remove -rdynamic CMakeFiles/cmTC_60bc9.dir/CheckFunctionExists.c.o -o cmTC_60bc9
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-YLEw1X'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CheckFunctionExists.cmake:93 (try_compile)"
+      - "/usr/share/kde4/apps/cmake/modules/FindX11.cmake:363 (CHECK_FUNCTION_EXISTS)"
+      - "/usr/share/kde4/apps/cmake/modules/Qt4ConfigDependentSettings.cmake:30 (FIND_PACKAGE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindQt4.cmake:1207 (INCLUDE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindKDE4Internal.cmake:392 (find_package)"
+      - "/usr/share/cmake/Modules/FindKDE4.cmake:98 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    checks:
+      - "Looking for shmat"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-pyfOZX"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-pyfOZX"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_MODULE_PATH: "/usr/share/kde4/apps/cmake/modules;/usr/share/kde4/apps/cmake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_SHMAT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-pyfOZX'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8d35b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_8d35b.dir/build.make CMakeFiles/cmTC_8d35b.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-pyfOZX'
+        Building C object CMakeFiles/cmTC_8d35b.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=shmat -o CMakeFiles/cmTC_8d35b.dir/CheckFunctionExists.c.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-pyfOZX/CheckFunctionExists.c
+        Linking C executable cmTC_8d35b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8d35b.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=shmat -rdynamic CMakeFiles/cmTC_8d35b.dir/CheckFunctionExists.c.o -o cmTC_8d35b
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-pyfOZX'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CheckLibraryExists.cmake:78 (try_compile)"
+      - "/usr/share/kde4/apps/cmake/modules/FindX11.cmake:377 (CHECK_LIBRARY_EXISTS)"
+      - "/usr/share/kde4/apps/cmake/modules/Qt4ConfigDependentSettings.cmake:30 (FIND_PACKAGE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindQt4.cmake:1207 (INCLUDE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindKDE4Internal.cmake:392 (find_package)"
+      - "/usr/share/cmake/Modules/FindKDE4.cmake:98 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    checks:
+      - "Looking for IceConnectionNumber in ICE"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-01jz3l"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-01jz3l"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_MODULE_PATH: "/usr/share/kde4/apps/cmake/modules;/usr/share/kde4/apps/cmake/modules"
+    buildResult:
+      variable: "CMAKE_LIB_ICE_HAS_ICECONNECTIONNUMBER"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-01jz3l'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d1d73/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d1d73.dir/build.make CMakeFiles/cmTC_d1d73.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-01jz3l'
+        Building C object CMakeFiles/cmTC_d1d73.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=IceConnectionNumber -o CMakeFiles/cmTC_d1d73.dir/CheckFunctionExists.c.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-01jz3l/CheckFunctionExists.c
+        Linking C executable cmTC_d1d73
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d1d73.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=IceConnectionNumber -rdynamic CMakeFiles/cmTC_d1d73.dir/CheckFunctionExists.c.o -o cmTC_d1d73  -lICE
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-01jz3l'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "/usr/share/cmake/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "/usr/share/kde4/apps/cmake/modules/Qt4ConfigDependentSettings.cmake:32 (FIND_PACKAGE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindQt4.cmake:1207 (INCLUDE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindKDE4Internal.cmake:392 (find_package)"
+      - "/usr/share/cmake/Modules/FindKDE4.cmake:98 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-YVHPvy"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-YVHPvy"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_MODULE_PATH: "/usr/share/kde4/apps/cmake/modules;/usr/share/kde4/apps/cmake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-YVHPvy'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_fed9b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_fed9b.dir/build.make CMakeFiles/cmTC_fed9b.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-YVHPvy'
+        Building C object CMakeFiles/cmTC_fed9b.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_fed9b.dir/src.c.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-YVHPvy/src.c
+        Linking C executable cmTC_fed9b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fed9b.dir/link.txt --verbose=1
+        /usr/bin/cc -rdynamic CMakeFiles/cmTC_fed9b.dir/src.c.o -o cmTC_fed9b
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-YVHPvy'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CheckSymbolExists.cmake:163 (try_compile)"
+      - "/usr/share/cmake/Modules/CheckSymbolExists.cmake:68 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "/usr/share/kde4/apps/cmake/modules/Qt4ConfigDependentSettings.cmake:328 (CHECK_SYMBOL_EXISTS)"
+      - "/usr/share/kde4/apps/cmake/modules/FindQt4.cmake:1207 (INCLUDE)"
+      - "/usr/share/kde4/apps/cmake/modules/FindKDE4Internal.cmake:392 (find_package)"
+      - "/usr/share/cmake/Modules/FindKDE4.cmake:98 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    checks:
+      - "Looking for _POSIX_TIMERS"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-cQ8pZT"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-cQ8pZT"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_MODULE_PATH: "/usr/share/kde4/apps/cmake/modules;/usr/share/kde4/apps/cmake/modules"
+    buildResult:
+      variable: "QT_POSIX_TIMERS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-cQ8pZT'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1954c/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1954c.dir/build.make CMakeFiles/cmTC_1954c.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-cQ8pZT'
+        Building C object CMakeFiles/cmTC_1954c.dir/CheckSymbolExists.c.o
+        /usr/bin/cc    -o CMakeFiles/cmTC_1954c.dir/CheckSymbolExists.c.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-cQ8pZT/CheckSymbolExists.c
+        Linking C executable cmTC_1954c
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1954c.dir/link.txt --verbose=1
+        /usr/bin/cc -rdynamic CMakeFiles/cmTC_1954c.dir/CheckSymbolExists.c.o -o cmTC_1954c  -lrt
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-cQ8pZT'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/CheckCXXSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "/usr/share/kde4/apps/cmake/modules/FindKDE4Internal.cmake:1096 (check_cxx_source_compiles)"
+      - "/usr/share/cmake/Modules/FindKDE4.cmake:98 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    checks:
+      - "Performing Test _OFFT_IS_64BIT"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-jtwmb1"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-jtwmb1"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_MODULE_PATH: "/usr/share/kde4/apps/cmake/modules"
+    buildResult:
+      variable: "_OFFT_IS_64BIT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-jtwmb1'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_830a4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_830a4.dir/build.make CMakeFiles/cmTC_830a4.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-jtwmb1'
+        Building CXX object CMakeFiles/cmTC_830a4.dir/src.cxx.o
+        /usr/bin/c++ -D_OFFT_IS_64BIT   -o CMakeFiles/cmTC_830a4.dir/src.cxx.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-jtwmb1/src.cxx
+        Linking CXX executable cmTC_830a4
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_830a4.dir/link.txt --verbose=1
+        /usr/bin/c++ -rdynamic CMakeFiles/cmTC_830a4.dir/src.cxx.o -o cmTC_830a4
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-jtwmb1'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "/usr/share/kde4/apps/cmake/modules/FindKDE4Internal.cmake:1205 (check_cxx_compiler_flag)"
+      - "/usr/share/cmake/Modules/FindKDE4.cmake:98 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    checks:
+      - "Performing Test HAVE_FPIE_SUPPORT"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-ndCBj1"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-ndCBj1"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common"
+      CMAKE_MODULE_PATH: "/usr/share/kde4/apps/cmake/modules"
+    buildResult:
+      variable: "HAVE_FPIE_SUPPORT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-ndCBj1'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_31cc4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_31cc4.dir/build.make CMakeFiles/cmTC_31cc4.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-ndCBj1'
+        Building CXX object CMakeFiles/cmTC_31cc4.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_FPIE_SUPPORT  -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common    -fPIE -o CMakeFiles/cmTC_31cc4.dir/src.cxx.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-ndCBj1/src.cxx
+        Linking CXX executable cmTC_31cc4
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_31cc4.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common  -rdynamic CMakeFiles/cmTC_31cc4.dir/src.cxx.o -o cmTC_31cc4
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-ndCBj1'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "/usr/share/kde4/apps/cmake/modules/FindKDE4Internal.cmake:1215 (check_cxx_compiler_flag)"
+      - "/usr/share/cmake/Modules/FindKDE4.cmake:98 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    checks:
+      - "Performing Test __KDE_HAVE_W_OVERLOADED_VIRTUAL"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-9LUSAm"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-9LUSAm"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common"
+      CMAKE_MODULE_PATH: "/usr/share/kde4/apps/cmake/modules"
+    buildResult:
+      variable: "__KDE_HAVE_W_OVERLOADED_VIRTUAL"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-9LUSAm'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_39a70/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_39a70.dir/build.make CMakeFiles/cmTC_39a70.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-9LUSAm'
+        Building CXX object CMakeFiles/cmTC_39a70.dir/src.cxx.o
+        /usr/bin/c++ -D__KDE_HAVE_W_OVERLOADED_VIRTUAL  -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common    -Woverloaded-virtual -o CMakeFiles/cmTC_39a70.dir/src.cxx.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-9LUSAm/src.cxx
+        Linking CXX executable cmTC_39a70
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_39a70.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common  -rdynamic CMakeFiles/cmTC_39a70.dir/src.cxx.o -o cmTC_39a70
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-9LUSAm'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "/usr/share/kde4/apps/cmake/modules/FindKDE4Internal.cmake:1221 (check_cxx_compiler_flag)"
+      - "/usr/share/cmake/Modules/FindKDE4.cmake:98 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    checks:
+      - "Performing Test __KDE_HAVE_GCC_VISIBILITY"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-aCADdY"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-aCADdY"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common -Woverloaded-virtual"
+      CMAKE_MODULE_PATH: "/usr/share/kde4/apps/cmake/modules"
+    buildResult:
+      variable: "__KDE_HAVE_GCC_VISIBILITY"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-aCADdY'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0f45d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0f45d.dir/build.make CMakeFiles/cmTC_0f45d.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-aCADdY'
+        Building CXX object CMakeFiles/cmTC_0f45d.dir/src.cxx.o
+        /usr/bin/c++ -D__KDE_HAVE_GCC_VISIBILITY  -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common -Woverloaded-virtual    -fvisibility=hidden -o CMakeFiles/cmTC_0f45d.dir/src.cxx.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-aCADdY/src.cxx
+        Linking CXX executable cmTC_0f45d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0f45d.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common -Woverloaded-virtual  -rdynamic CMakeFiles/cmTC_0f45d.dir/src.cxx.o -o cmTC_0f45d
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeScratch/TryCompile-aCADdY'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/kde4/apps/cmake/modules/FindKDE4Internal.cmake:1263 (try_compile)"
+      - "/usr/share/cmake/Modules/FindKDE4.cmake:98 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeTmp"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common -Woverloaded-virtual -fno-threadsafe-statics"
+      CMAKE_MODULE_PATH: "/usr/share/kde4/apps/cmake/modules"
+    buildResult:
+      variable: "_basic_compile_result"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_62041/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_62041.dir/build.make CMakeFiles/cmTC_62041.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeTmp'
+        Building CXX object CMakeFiles/cmTC_62041.dir/check_qt_application.cpp.o
+        /usr/bin/c++  -I/usr/include/phonon -I/usr/include/QtXmlPatterns -I/usr/include/QtXml -I/usr/include/QtUiTools -I/usr/include/QtTest -I/usr/include/QtSvg -I/usr/include/QtSql -I/usr/include/QtScriptTools -I/usr/include/QtScript -I/usr/include/QtOpenGL -I/usr/include/QtNetwork -I/usr/include/QtMultimedia -I/usr/include/QtHelp -I/usr/include/QtDesigner -I/usr/include/QtDeclarative -I/usr/include/QtDBus -I/usr/include/Qt3Support -I/usr/include/QtGui -I/usr/include/QtCore -I/usr/include/Qt -I/usr/lib64/qt4/mkspecs/default -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common -Woverloaded-virtual -fno-threadsafe-statics  -o CMakeFiles/cmTC_62041.dir/check_qt_application.cpp.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeTmp/check_qt_application.cpp
+        Linking CXX executable cmTC_62041
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_62041.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common -Woverloaded-virtual -fno-threadsafe-statics  -rdynamic CMakeFiles/cmTC_62041.dir/check_qt_application.cpp.o -o cmTC_62041
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeTmp'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/kde4/apps/cmake/modules/FindKDE4Internal.cmake:1275 (try_compile)"
+      - "/usr/share/cmake/Modules/FindKDE4.cmake:98 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    directories:
+      source: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeTmp"
+      binary: "/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common -Woverloaded-virtual -fno-threadsafe-statics -fvisibility=hidden"
+      CMAKE_MODULE_PATH: "/usr/share/kde4/apps/cmake/modules"
+    buildResult:
+      variable: "_compile_result"
+      cached: true
+      stdout: |
+        Change Dir: '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cd43d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cd43d.dir/build.make CMakeFiles/cmTC_cd43d.dir/build
+        gmake[1]: Entering directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeTmp'
+        Building CXX object CMakeFiles/cmTC_cd43d.dir/check_qt_visibility.cpp.o
+        /usr/bin/c++  -I/usr/include/phonon -I/usr/include/QtXmlPatterns -I/usr/include/QtXml -I/usr/include/QtUiTools -I/usr/include/QtTest -I/usr/include/QtSvg -I/usr/include/QtSql -I/usr/include/QtScriptTools -I/usr/include/QtScript -I/usr/include/QtOpenGL -I/usr/include/QtNetwork -I/usr/include/QtMultimedia -I/usr/include/QtHelp -I/usr/include/QtDesigner -I/usr/include/QtDeclarative -I/usr/include/QtDBus -I/usr/include/Qt3Support -I/usr/include/QtGui -I/usr/include/QtCore -I/usr/include/Qt -I/usr/lib64/qt4/mkspecs/default -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common -Woverloaded-virtual -fno-threadsafe-statics -fvisibility=hidden  -o CMakeFiles/cmTC_cd43d.dir/check_qt_visibility.cpp.o -c /home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeTmp/check_qt_visibility.cpp
+        Linking CXX executable cmTC_cd43d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cd43d.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wnon-virtual-dtor -Wno-long-long -Wundef -Wcast-align -Wchar-subscripts -Wall -W -Wpointer-arith -Wformat-security -fno-exceptions -DQT_NO_EXCEPTIONS -fno-check-new -fno-common -Woverloaded-virtual -fno-threadsafe-statics -fvisibility=hidden  -rdynamic CMakeFiles/cmTC_cd43d.dir/check_qt_visibility.cpp.o -o cmTC_cd43d
+        gmake[1]: Leaving directory '/home/juergen/kover-src/koverartist-0.7.6-FERTIG/build-fedora43-qt4/CMakeFiles/CMakeTmp'
+        
+      exitCode: 0
+...

@@ -1,0 +1,16 @@
+*~
+*.o
+*.deb
+*.rpm
+*.tar.gz
+*.tar.bz2
+moc_*
+.kdev4
+build
+examples
+Makefile
+cmake_install.cmake
+cmake_uninstall.cmake
+CMakeFiles
+CMakeTmp
+CMakeCache.txt

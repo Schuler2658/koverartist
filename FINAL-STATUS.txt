@@ -1,0 +1,11 @@
+========================================
+ KoverArtist 0.7.6 - FINAL ENDTEST
+========================================
+✅ CD-Erkennung
+✅ GNUDB / CDDB
+✅ komplette Trackliste
+✅ Cover-Suche
+✅ Firefox-Webbild Drag & Drop
+✅ Front / Back Auswahl
+✅ Projekt speichern / öffnen
+========================================

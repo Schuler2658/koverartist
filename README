@@ -1,0 +1,59 @@
+KoverArtist, (c) 2006-2011 Stefan Taferner <taferner@kde.org>
+
+KoverArtist 0.7.6 – further development
+========================================
+
+This version is a community-maintained further development of the
+original KoverArtist 0.7.6 by Stefan Taferner.
+
+Further development:
+   Jürgen Schuler
+
+Development assistance:
+   ChatGPT
+
+This version includes improvements and maintenance work including
+automatic DVD detection, DVD metadata import, portable AppImage
+packaging and bundled runtime resources.
+
+All files in this release are under GNU GENERAL PUBLIC LICENSE
+version 2, please see the file COPYING for details.
+
+
+KoverArtist is a program for the fast creation of covers for
+cd/dvd cases and boxes. The main idea behind it is to be able
+to create decent looking covers with some mouseclicks.
+
+The project started from my need for some decent covers for the
+films I record from television and then often burn on dvd for
+archiving.
+
+With series I usualy start with one or two dvds, and add more as
+more episodes are available. So the program - KoverArtist - had
+to be flexible enough to handle that. This also requires changing
+covers on the fly to use cases that can house more discs.
+
+Well, you probably already got an idea what KoverArtist can do.
+In the src/examples directory are some examples that you can try.
+
+Some features of KoverArtist:
+
+- Can handle multiple discs
+- Nice text effects with transparency
+- Ability to switch cases on the fly (cd/dvd/slim/box/...)
+- Can import KMediaFactory and Kover projects
+
+There is an already long list of features and ideas that I tried
+to summarize in the TODO file.
+
+
+Custom CD Cases
+===============
+
+You can add your own cases, either by adding them to the installation
+directory (e.g. /usr/share/apps/kde4/koverartist/cases for Kubuntu),
+or by adding them locally to ~/.kde/share/apps/koverartist/cases.
+
+If you have new cases that you think are worth to be included, then
+please send them to me (taferner@kde.org) and I will add them to the
+next release.
